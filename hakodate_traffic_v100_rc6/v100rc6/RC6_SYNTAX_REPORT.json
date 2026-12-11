@@ -1,0 +1,216 @@
+{
+  "passed": true,
+  "scripts": 42,
+  "checks": [
+    {
+      "file": "index.html",
+      "script": 1,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 2,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 3,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 4,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 5,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 6,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 7,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 8,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 9,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 10,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 11,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 12,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 13,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 14,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 15,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 16,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 17,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 18,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 19,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 20,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 21,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 22,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 23,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 24,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 25,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 26,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 27,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 28,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 29,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 30,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 31,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 32,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 33,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 34,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 35,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 36,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 37,
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "script": 38,
+      "pass": true
+    },
+    {
+      "file": "admin.html",
+      "script": 1,
+      "pass": true
+    },
+    {
+      "file": "admin.html",
+      "script": 2,
+      "pass": true
+    },
+    {
+      "file": "実機チェック.html",
+      "script": 1,
+      "pass": true
+    },
+    {
+      "file": "暗号化バックアップ.html",
+      "script": 1,
+      "pass": true
+    }
+  ]
+}

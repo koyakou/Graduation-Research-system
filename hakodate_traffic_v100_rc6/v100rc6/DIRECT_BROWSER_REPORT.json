@@ -1,0 +1,8 @@
+{
+  "scope": "Linux Chromium file://, real browser localStorage and reload; synthetic participant only; not Windows",
+  "checks": {},
+  "errors": [],
+  "externalRequests": [],
+  "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/v100rc2/index.html\nCall log:\n  - navigating to \"file:///mnt/data/v100rc2/index.html\", waiting until \"domcontentloaded\"\n",
+  "passed": false
+}

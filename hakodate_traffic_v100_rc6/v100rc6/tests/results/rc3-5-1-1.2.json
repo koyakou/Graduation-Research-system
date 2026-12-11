@@ -1,0 +1,3177 @@
+{
+  "combinations": 27,
+  "rows": [
+    {
+      "timeFactor": 1,
+      "costFactor": 1.2,
+      "validation": {
+        "durationSeconds": 300,
+        "startHour": 8,
+        "confirmedSectionMatches": 0,
+        "comparisonType": "road name only; no paired location errors or hourly volume calibration",
+        "routes": [
+          {
+            "name": "五稜郭公園線",
+            "referenceSections": 2,
+            "referenceSpeedMin": 11.6,
+            "referenceSpeedMax": 21.3,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 1195,
+              "max": 1195
+            },
+            "networkEdges": 128,
+            "activeEdges": 113,
+            "simSpeedKmh": 20.51217877857327,
+            "carCrossings": 751,
+            "busCrossings": 94
+          },
+          {
+            "name": "元村恵山線",
+            "referenceSections": 2,
+            "referenceSpeedMin": 24.1,
+            "referenceSpeedMax": 34.4,
+            "referenceHourly": {
+              "sites": 2,
+              "min": 15,
+              "max": 120
+            },
+            "networkEdges": 0,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館上磯線",
+            "referenceSections": 7,
+            "referenceSpeedMin": 18.7,
+            "referenceSpeedMax": 29.1,
+            "referenceHourly": {
+              "sites": 6,
+              "min": 696,
+              "max": 2107
+            },
+            "networkEdges": 612,
+            "activeEdges": 585,
+            "simSpeedKmh": 29.408648043071622,
+            "carCrossings": 5045,
+            "busCrossings": 341
+          },
+          {
+            "name": "函館南茅部線",
+            "referenceSections": 7,
+            "referenceSpeedMin": 15.8,
+            "referenceSpeedMax": 53.4,
+            "referenceHourly": {
+              "sites": 6,
+              "min": 213,
+              "max": 1433
+            },
+            "networkEdges": 737,
+            "activeEdges": 465,
+            "simSpeedKmh": 27.12339109549151,
+            "carCrossings": 4588,
+            "busCrossings": 243
+          },
+          {
+            "name": "函館恵山線",
+            "referenceSections": 3,
+            "referenceSpeedMin": 19.8,
+            "referenceSpeedMax": 60.6,
+            "referenceHourly": {
+              "sites": 3,
+              "min": 48,
+              "max": 232
+            },
+            "networkEdges": 0,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館新外環状道路;空港道路",
+            "referenceSections": 3,
+            "referenceSpeedMin": 74.1,
+            "referenceSpeedMax": 87.9,
+            "referenceHourly": {
+              "sites": 3,
+              "min": 765,
+              "max": 2050
+            },
+            "networkEdges": 301,
+            "activeEdges": 177,
+            "simSpeedKmh": 59.36732021259593,
+            "carCrossings": 235,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館新道",
+            "referenceSections": 1,
+            "referenceSpeedMin": 56.3,
+            "referenceSpeedMax": 61.6,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 2013,
+              "max": 2013
+            },
+            "networkEdges": 282,
+            "activeEdges": 63,
+            "simSpeedKmh": 47.53053137485377,
+            "carCrossings": 122,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館江差自動車道;函館茂辺地道路",
+            "referenceSections": 1,
+            "referenceSpeedMin": 68.5,
+            "referenceSpeedMax": 80.3,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 1491,
+              "max": 1491
+            },
+            "networkEdges": 110,
+            "activeEdges": 16,
+            "simSpeedKmh": 48.62926103516249,
+            "carCrossings": 16,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館港線",
+            "referenceSections": 1,
+            "referenceSpeedMin": 10.4,
+            "referenceSpeedMax": 12.9,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 824,
+              "max": 824
+            },
+            "networkEdges": 6,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館漁港線",
+            "referenceSections": 1,
+            "referenceSpeedMin": 21.6,
+            "referenceSpeedMax": 23.9,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 148,
+              "max": 148
+            },
+            "networkEdges": 98,
+            "activeEdges": 35,
+            "simSpeedKmh": 29.415527285116816,
+            "carCrossings": 49,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館空港インター線",
+            "referenceSections": 1,
+            "referenceSpeedMin": 39.9,
+            "referenceSpeedMax": 42.1,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 513,
+              "max": 513
+            },
+            "networkEdges": 126,
+            "activeEdges": 66,
+            "simSpeedKmh": 29.42454777415042,
+            "carCrossings": 105,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館空港線",
+            "referenceSections": 2,
+            "referenceSpeedMin": 23,
+            "referenceSpeedMax": 41.4,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 918,
+              "max": 918
+            },
+            "networkEdges": 201,
+            "activeEdges": 175,
+            "simSpeedKmh": 29.563445467941467,
+            "carCrossings": 241,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館臨空工業団地線",
+            "referenceSections": 2,
+            "referenceSpeedMin": 32.3,
+            "referenceSpeedMax": 34.6,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 410,
+              "max": 410
+            },
+            "networkEdges": 224,
+            "activeEdges": 120,
+            "simSpeedKmh": 30.058847985933735,
+            "carCrossings": 699,
+            "busCrossings": 12
+          },
+          {
+            "name": "国道227号",
+            "referenceSections": 2,
+            "referenceSpeedMin": 28.7,
+            "referenceSpeedMax": 35,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 1905,
+              "max": 1905
+            },
+            "networkEdges": 528,
+            "activeEdges": 300,
+            "simSpeedKmh": 39.98362806665377,
+            "carCrossings": 1184,
+            "busCrossings": 0
+          },
+          {
+            "name": "国道278号",
+            "referenceSections": 16,
+            "referenceSpeedMin": 15.1,
+            "referenceSpeedMax": 62.4,
+            "referenceHourly": {
+              "sites": 10,
+              "min": 68,
+              "max": 1389
+            },
+            "networkEdges": 732,
+            "activeEdges": 299,
+            "simSpeedKmh": 27.410544166544977,
+            "carCrossings": 436,
+            "busCrossings": 93
+          },
+          {
+            "name": "国道279号",
+            "referenceSections": 3,
+            "referenceSpeedMin": 6.2,
+            "referenceSpeedMax": 23.1,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 540,
+              "max": 540
+            },
+            "networkEdges": 143,
+            "activeEdges": 114,
+            "simSpeedKmh": 25.51484144858111,
+            "carCrossings": 412,
+            "busCrossings": 35
+          },
+          {
+            "name": "国道5号",
+            "referenceSections": 11,
+            "referenceSpeedMin": 16.8,
+            "referenceSpeedMax": 56.7,
+            "referenceHourly": {
+              "sites": 9,
+              "min": 449,
+              "max": 2449
+            },
+            "networkEdges": 840,
+            "activeEdges": 759,
+            "simSpeedKmh": 36.8294538826148,
+            "carCrossings": 4892,
+            "busCrossings": 10
+          },
+          {
+            "name": "椴法華港線",
+            "referenceSections": 2,
+            "referenceSpeedMin": 13.2,
+            "referenceSpeedMax": 34.4,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 100,
+              "max": 100
+            },
+            "networkEdges": 0,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "立待岬函館停車場線",
+            "referenceSections": 1,
+            "referenceSpeedMin": 29,
+            "referenceSpeedMax": 29,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 34,
+              "max": 34
+            },
+            "networkEdges": 56,
+            "activeEdges": 18,
+            "simSpeedKmh": 19.215786781203683,
+            "carCrossings": 16,
+            "busCrossings": 3
+          },
+          {
+            "name": "米原古川線",
+            "referenceSections": 1,
+            "referenceSpeedMin": 43,
+            "referenceSpeedMax": 44.1,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 121,
+              "max": 121
+            },
+            "networkEdges": 154,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "臼尻豊崎線",
+            "referenceSections": 2,
+            "referenceSpeedMin": 28.8,
+            "referenceSpeedMax": 35.3,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 136,
+              "max": 136
+            },
+            "networkEdges": 0,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "蛾眉野原木線",
+            "referenceSections": 1,
+            "referenceSpeedMin": 21.5,
+            "referenceSpeedMax": 21.5,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 23,
+              "max": 23
+            },
+            "networkEdges": 0,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "赤川函館線",
+            "referenceSections": 4,
+            "referenceSpeedMin": 19.3,
+            "referenceSpeedMax": 33.9,
+            "referenceHourly": {
+              "sites": 3,
+              "min": 1199,
+              "max": 1906
+            },
+            "networkEdges": 640,
+            "activeEdges": 470,
+            "simSpeedKmh": 30.136801383491175,
+            "carCrossings": 4162,
+            "busCrossings": 115
+          }
+        ],
+        "measuredEdges": 24178
+      },
+      "ids": [],
+      "names": [],
+      "cost": 0,
+      "seed": 42,
+      "clock": "08:00",
+      "duration": 300,
+      "requested": 2340,
+      "unreachable": 0,
+      "odHash": 4177844820,
+      "bus": 6.367521367521367,
+      "expectedBus": 6.219448208222335,
+      "choiceMetrics": {
+        "regions": [
+          {
+            "n": 172,
+            "bus": 7,
+            "probability": 6.666449746899443
+          },
+          {
+            "n": 667,
+            "bus": 54,
+            "probability": 44.32301499416431
+          },
+          {
+            "n": 440,
+            "bus": 21,
+            "probability": 15.984227184065539
+          },
+          {
+            "n": 544,
+            "bus": 27,
+            "probability": 31.107316342603486
+          },
+          {
+            "n": 517,
+            "bus": 40,
+            "probability": 47.45407980466995
+          },
+          {
+            "n": 0,
+            "bus": 0,
+            "probability": 0
+          }
+        ],
+        "purposes": [
+          {
+            "n": 853,
+            "bus": 21,
+            "probability": 23.2807377674974
+          },
+          {
+            "n": 368,
+            "bus": 37,
+            "probability": 40.70077912097788
+          },
+          {
+            "n": 564,
+            "bus": 53,
+            "probability": 46.411789914674344
+          },
+          {
+            "n": 295,
+            "bus": 12,
+            "probability": 12.282097664076716
+          },
+          {
+            "n": 260,
+            "bus": 26,
+            "probability": 22.85968360517638
+          }
+        ],
+        "schoolSurvey": {
+          "summer": {
+            "bus": 83,
+            "car": 85
+          },
+          "winter": {
+            "bus": 163,
+            "car": 165
+          }
+        },
+        "method": "regional and PT purpose relative odds (public transport proxy, capped 0.5–2), relative odds retained; global intercept fitted to citywide two-mode share",
+        "calibration": {
+          "source": "函館市地域公共交通計画 (2024), 図5-2, 2019 PT",
+          "sourceUrl": "https://www.city.hakodate.hokkaido.jp/docs/2024020700137/file_contents/keikaku.pdf#page=55",
+          "busShare": 5,
+          "carShare": 68.4,
+          "target": 0.06811989100817438,
+          "date": "2026-12-04",
+          "start": "08:00",
+          "seconds": 300,
+          "seed": 42,
+          "method": "expected share intercept calibration",
+          "globalBusBias": 1.3967774048429518
+        }
+      },
+      "congestion": 7.059943309590302,
+      "co2": 441.20998525173104,
+      "travel": 2.10062893081761,
+      "wait": 1.5187560099394206,
+      "completed": 424,
+      "boarded": 23,
+      "slowSamples": 33749,
+      "allSamples": 478035,
+      "entry": {
+        "selected": 2191,
+        "entered": 2186,
+        "everQueued": 91,
+        "waiting": 5,
+        "peakWaiting": 14,
+        "waitSeconds": 926.5,
+        "maxWaitSeconds": 57,
+        "roadTravelSeconds": 53260,
+        "completedEntryWaitSeconds": 180,
+        "regions": {
+          "0": {
+            "selected": 165,
+            "entered": 165,
+            "waiting": 0,
+            "peakWaiting": 4,
+            "waitSeconds": 95
+          },
+          "1": {
+            "selected": 613,
+            "entered": 610,
+            "waiting": 3,
+            "peakWaiting": 9,
+            "waitSeconds": 390.5
+          },
+          "2": {
+            "selected": 419,
+            "entered": 419,
+            "waiting": 0,
+            "peakWaiting": 4,
+            "waitSeconds": 200.5
+          },
+          "3": {
+            "selected": 517,
+            "entered": 515,
+            "waiting": 2,
+            "peakWaiting": 4,
+            "waitSeconds": 35.5
+          },
+          "4": {
+            "selected": 477,
+            "entered": 477,
+            "waiting": 0,
+            "peakWaiting": 4,
+            "waitSeconds": 205
+          }
+        },
+        "queuedCount": 5,
+        "active": 1762,
+        "completed": 424,
+        "pendingWaitSeconds": 220,
+        "oldestWaitSeconds": 56,
+        "meanEntryWaitSeconds": 0.4238334858188472,
+        "meanCompletedRoadSeconds": 125.61320754716981,
+        "meanCompletedEntryWaitSeconds": 0.42452830188679247,
+        "balanced": true,
+        "hotspots": [
+          {
+            "edge": 20992,
+            "from": [
+              140.7415372,
+              41.8064571
+            ],
+            "to": [
+              140.7414421,
+              41.8059073
+            ],
+            "waiting": 2,
+            "waitSeconds": 100
+          },
+          {
+            "edge": 36006,
+            "from": [
+              140.7649139,
+              41.8122094
+            ],
+            "to": [
+              140.765038,
+              41.8121695
+            ],
+            "waiting": 2,
+            "waitSeconds": 86
+          },
+          {
+            "edge": 67973,
+            "from": [
+              140.7405919,
+              41.777672
+            ],
+            "to": [
+              140.7404677,
+              41.7775682
+            ],
+            "waiting": 1,
+            "waitSeconds": 34
+          }
+        ]
+      },
+      "passengers": {
+        "requested": 149,
+        "boarded": 23,
+        "completed": 1,
+        "unfinishedExit": 0,
+        "waitSeconds": 2095.8832937164007,
+        "rideSeconds": 211,
+        "denied": 0,
+        "uniqueDenied": 0,
+        "accessSeconds": 151.61670628359934,
+        "stops": {
+          "[\"41E\",\"昭和小学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41C\",\"五稜郭［カラオケ館前］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"杉並町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"21\",\"湯川中学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43F\",\"元町［函館市］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"95\",\"棒二森屋前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"函館自動車学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16A\",\"稲荷神社前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"72\",\"中央小学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"61\",\"函館バスセンター\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"33\",\"松風町［そよかぜ前］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"74\",\"新都市病院前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73\",\"湯倉神社前4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43\",\"中の橋\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"千歳町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55\",\"松風町［成田山前］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"62\",\"五稜郭8\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"33B\",\"亀田中学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"30\",\"中央病院前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"68\",\"千代台\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"昭和二丁目\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"千代台\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55A\",\"富岡\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"12\",\"テーオーデパート前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41A\",\"湯川温泉電停前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73A\",\"日吉町一丁目\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"70A\",\"新都市病院正門前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"60A\",\"本通中学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"25\",\"亀田支所前2\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"21\",\"学園前［函館ラ・サール高］\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"昭和橋\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"76\",\"函館高専前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"柏木町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55G\",\"昭和一丁目［函館市］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"60B\",\"函館駅前7\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55\",\"棒二森屋前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43F\",\"公会堂前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"11\",\"湯川中学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"82\",\"五稜郭8\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"83\",\"合同庁舎前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"67\",\"中央小学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"国立病院前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73A\",\"学園前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"12\",\"湯川団地中央\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16A\",\"花園町6\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41E\",\"昭和二丁目\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"96\",\"湯川3丁目\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"60A\",\"農住団地中央通\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"30\",\"函館高等支援学校（構内）\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"74\",\"昭和ターミナル\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"五稜郭4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43C\",\"十字街\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"7E\",\"湯倉神社前4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"70A\",\"石川学園台\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"30A\",\"医師会病院前\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41C\",\"五稜郭病院前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"76\",\"電話交換局前\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43\",\"大縄町［高砂通］\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"堀川町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"12\",\"新世橋\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"五稜郭［五稜郭ビル前］\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"昭和営業所\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"21\",\"日吉町一丁目\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"25\",\"函館駅前7\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55G\",\"昭和Ｔ［村瀬鉄工所前］\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"95\",\"函館駅前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73\",\"電話交換局前\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"7B\",\"亀田支所前4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43F\",\"弥生町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"60A\",\"吉田眼科病院\"]": {
+            "boarded": 2,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"堀川町中通\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43\",\"昭和通\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"67\",\"亀田支所前5\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73A\",\"湯川中学校前\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"深堀町\"]": {
+            "boarded": 2,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41A\",\"湯倉神社前3\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16A\",\"団地通\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"深堀町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55A\",\"亀田支所前1\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"62\",\"五稜郭病院前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"11\",\"湯倉神社前4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"70A\",\"北美原クリニック前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"68\",\"桐花通中央\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41E\",\"昭和営業所\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73\",\"函館高専前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"25\",\"富岡\"]": {
+            "boarded": 2,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"昭和橋\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"21\",\"花園町4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43F\",\"幸坂\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"昭和一丁目［函館市］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"12\",\"湯川団地北口［セブンイレブン］\"]": {
+            "boarded": 2,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"82\",\"杉並町\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43C\",\"西高校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43\",\"若松町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"30\",\"NCV函館センター\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"12\",\"宮前町［家具ムロザキ前］\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41\",\"ポリテクセンター函館\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16A\",\"ポリテクセンター函館\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"72\",\"神山通\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"74\",\"亀田中学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"83\",\"中の橋\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55\",\"函館駅前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41C\",\"市立函館高校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73A\",\"湯倉神社前4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"33\",\"函館バスセンター\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"的場町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"12\",\"上湯川小学校下\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41A\",\"湯川中学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"76\",\"湯倉神社前5\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"70A\",\"石川町中央\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"33B\",\"亀田支所前2\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"21\",\"花園団地通\"]": {
+            "boarded": 0,
+            "alighted": 1,
+            "visits": 1
+          },
+          "[\"43F\",\"入舟町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"60A\",\"本通小学校裏\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"30\",\"昭和橋\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"国立病院前\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"テーオーデパート前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41\",\"花園町3\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"千歳町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"25\",\"松風町［そよかぜ前］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"51\",\"函館駅前5\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          }
+        },
+        "loads": {
+          "11": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "12": {
+            "samples": 6,
+            "sum": 5,
+            "max": 2
+          },
+          "16": {
+            "samples": 7,
+            "sum": 3,
+            "max": 1
+          },
+          "21": {
+            "samples": 5,
+            "sum": 3,
+            "max": 1
+          },
+          "25": {
+            "samples": 4,
+            "sum": 2,
+            "max": 2
+          },
+          "30": {
+            "samples": 4,
+            "sum": 0,
+            "max": 0
+          },
+          "33": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "41": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "43": {
+            "samples": 4,
+            "sum": 3,
+            "max": 1
+          },
+          "47": {
+            "samples": 7,
+            "sum": 0,
+            "max": 0
+          },
+          "51": {
+            "samples": 1,
+            "sum": 0,
+            "max": 0
+          },
+          "55": {
+            "samples": 3,
+            "sum": 0,
+            "max": 0
+          },
+          "61": {
+            "samples": 1,
+            "sum": 0,
+            "max": 0
+          },
+          "62": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "67": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "68": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "72": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "73": {
+            "samples": 3,
+            "sum": 2,
+            "max": 1
+          },
+          "74": {
+            "samples": 3,
+            "sum": 0,
+            "max": 0
+          },
+          "76": {
+            "samples": 3,
+            "sum": 2,
+            "max": 1
+          },
+          "82": {
+            "samples": 2,
+            "sum": 1,
+            "max": 1
+          },
+          "83": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "85": {
+            "samples": 7,
+            "sum": 4,
+            "max": 2
+          },
+          "95": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "96": {
+            "samples": 1,
+            "sum": 0,
+            "max": 0
+          },
+          "41E": {
+            "samples": 3,
+            "sum": 1,
+            "max": 1
+          },
+          "41C": {
+            "samples": 3,
+            "sum": 0,
+            "max": 0
+          },
+          "43F": {
+            "samples": 5,
+            "sum": 2,
+            "max": 1
+          },
+          "16A": {
+            "samples": 4,
+            "sum": 0,
+            "max": 0
+          },
+          "33B": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "55A": {
+            "samples": 2,
+            "sum": 1,
+            "max": 1
+          },
+          "41A": {
+            "samples": 3,
+            "sum": 0,
+            "max": 0
+          },
+          "73A": {
+            "samples": 4,
+            "sum": 2,
+            "max": 1
+          },
+          "70A": {
+            "samples": 4,
+            "sum": 0,
+            "max": 0
+          },
+          "60A": {
+            "samples": 4,
+            "sum": 4,
+            "max": 2
+          },
+          "55G": {
+            "samples": 2,
+            "sum": 1,
+            "max": 1
+          },
+          "60B": {
+            "samples": 1,
+            "sum": 0,
+            "max": 0
+          },
+          "43C": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "7E": {
+            "samples": 1,
+            "sum": 0,
+            "max": 0
+          },
+          "30A": {
+            "samples": 1,
+            "sum": 1,
+            "max": 1
+          },
+          "7B": {
+            "samples": 1,
+            "sum": 0,
+            "max": 0
+          }
+        },
+        "walking": 8,
+        "atStop": 118,
+        "pendingWaitSeconds": 14393.389388327676,
+        "waiting": 126,
+        "onboard": 22
+      },
+      "emissions": {
+        "parameters": {
+          "source": "MLIT 2009, PDF p12",
+          "minSpeed": 5,
+          "maxSpeed": 80,
+          "idleOnlyKgPerHour": {
+            "car": 0.8,
+            "bus": 2.5
+          }
+        },
+        "method": "MLIT 2009 direction-specific edge average speed over run; distance factor includes traffic delay; no separate acceleration or idle addition except zero-distance edges (assumed rate). Not local fleet calibration.",
+        "car": {
+          "km": 2168.93361551652,
+          "vehicleSeconds": 289890.5,
+          "idleSeconds": 20650.5,
+          "movingKg": 400.5749889087277,
+          "idleKg": 0,
+          "accelerationKg": 0,
+          "clampedEdges": 234,
+          "totalKg": 400.5749889087277
+        },
+        "bus": {
+          "km": 57.77988955806863,
+          "vehicleSeconds": 12944,
+          "idleSeconds": 5782,
+          "movingKg": 40.63499634300337,
+          "idleKg": 0,
+          "accelerationKg": 0,
+          "clampedEdges": 95,
+          "totalKg": 40.63499634300337
+        },
+        "totalKg": 441.20998525173104
+      },
+      "infra": {
+        "baselineTargets": {
+          "right": [
+            68866,
+            33885,
+            41711,
+            33880,
+            40174,
+            67950,
+            77627,
+            73474,
+            67857,
+            53915,
+            67956,
+            65488,
+            42676,
+            72790,
+            63475,
+            73440,
+            61514,
+            21207,
+            45070,
+            53773
+          ],
+          "detour": [
+            7801,
+            53688,
+            67971,
+            63452,
+            60937,
+            67972,
+            35933,
+            7785,
+            68866,
+            40068,
+            35938,
+            77615,
+            20994,
+            21107,
+            36868,
+            33858,
+            33895,
+            67961,
+            68641,
+            77637,
+            35915,
+            40412,
+            40066,
+            67941,
+            550,
+            33877,
+            36806,
+            78448,
+            68717,
+            53687,
+            21012,
+            21338,
+            33885,
+            55000,
+            77883,
+            20996,
+            33781,
+            35937,
+            77624,
+            53194,
+            36848,
+            36005,
+            33835,
+            77847,
+            33815,
+            67899,
+            53913,
+            33770,
+            22899,
+            53683,
+            12085,
+            78032,
+            19546,
+            580,
+            63435,
+            87444,
+            67897,
+            41627,
+            36805,
+            41711
+          ]
+        },
+        "rightLaneEdges": [],
+        "rightLaneVehicles": 0,
+        "invalidLaneVehicles": 0,
+        "detourTargets": [],
+        "detour": {
+          "changedEvents": 0,
+          "changedPatterns": 0,
+          "addedMetersAcrossEvents": 0,
+          "removedTargetTraversals": 0,
+          "activeWindowChangedEvents": 0
+        },
+        "assumptions": "基準低速時間上位の幹線を対象。右折専用車線は進入路全長の近似。迂回は停留所を残し1区間を変更、距離上限1.6倍・2.5km、時刻表は変更なし。"
+      },
+      "rightLaneVehicleSteps": 0,
+      "invalidLaneVehicleSteps": 0,
+      "assessment": {
+        "metric": "congestion",
+        "achieved": false,
+        "target": 6.77754557720669,
+        "change": 0,
+        "primary": {
+          "metric": "congestion",
+          "achieved": false,
+          "target": 6.77754557720669,
+          "change": 0
+        },
+        "guard": {
+          "metric": "bus",
+          "achieved": true,
+          "target": 5.730769230769231,
+          "change": 0
+        }
+      },
+      "checks": {
+        "duration": true,
+        "odSame": true,
+        "entryBalance": true,
+        "passengerBalance": true,
+        "red": true,
+        "overlap": true,
+        "rightLane": true,
+        "congestion": true,
+        "travel": true,
+        "bus": true,
+        "wait": true,
+        "co2": true,
+        "range": true,
+        "unreachable": true
+      },
+      "pass": true,
+      "elapsedMs": 10801
+    },
+    {
+      "timeFactor": 1,
+      "costFactor": 1.2,
+      "validation": {
+        "durationSeconds": 300,
+        "startHour": 8,
+        "confirmedSectionMatches": 0,
+        "comparisonType": "road name only; no paired location errors or hourly volume calibration",
+        "routes": [
+          {
+            "name": "五稜郭公園線",
+            "referenceSections": 2,
+            "referenceSpeedMin": 11.6,
+            "referenceSpeedMax": 21.3,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 1195,
+              "max": 1195
+            },
+            "networkEdges": 128,
+            "activeEdges": 113,
+            "simSpeedKmh": 20.76452448932743,
+            "carCrossings": 746,
+            "busCrossings": 94
+          },
+          {
+            "name": "元村恵山線",
+            "referenceSections": 2,
+            "referenceSpeedMin": 24.1,
+            "referenceSpeedMax": 34.4,
+            "referenceHourly": {
+              "sites": 2,
+              "min": 15,
+              "max": 120
+            },
+            "networkEdges": 0,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館上磯線",
+            "referenceSections": 7,
+            "referenceSpeedMin": 18.7,
+            "referenceSpeedMax": 29.1,
+            "referenceHourly": {
+              "sites": 6,
+              "min": 696,
+              "max": 2107
+            },
+            "networkEdges": 612,
+            "activeEdges": 585,
+            "simSpeedKmh": 29.509602191449442,
+            "carCrossings": 4847,
+            "busCrossings": 341
+          },
+          {
+            "name": "函館南茅部線",
+            "referenceSections": 7,
+            "referenceSpeedMin": 15.8,
+            "referenceSpeedMax": 53.4,
+            "referenceHourly": {
+              "sites": 6,
+              "min": 213,
+              "max": 1433
+            },
+            "networkEdges": 737,
+            "activeEdges": 465,
+            "simSpeedKmh": 27.361962493445734,
+            "carCrossings": 4489,
+            "busCrossings": 243
+          },
+          {
+            "name": "函館恵山線",
+            "referenceSections": 3,
+            "referenceSpeedMin": 19.8,
+            "referenceSpeedMax": 60.6,
+            "referenceHourly": {
+              "sites": 3,
+              "min": 48,
+              "max": 232
+            },
+            "networkEdges": 0,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館新外環状道路;空港道路",
+            "referenceSections": 3,
+            "referenceSpeedMin": 74.1,
+            "referenceSpeedMax": 87.9,
+            "referenceHourly": {
+              "sites": 3,
+              "min": 765,
+              "max": 2050
+            },
+            "networkEdges": 301,
+            "activeEdges": 177,
+            "simSpeedKmh": 59.36732021259593,
+            "carCrossings": 235,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館新道",
+            "referenceSections": 1,
+            "referenceSpeedMin": 56.3,
+            "referenceSpeedMax": 61.6,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 2013,
+              "max": 2013
+            },
+            "networkEdges": 282,
+            "activeEdges": 63,
+            "simSpeedKmh": 47.51506592193505,
+            "carCrossings": 123,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館江差自動車道;函館茂辺地道路",
+            "referenceSections": 1,
+            "referenceSpeedMin": 68.5,
+            "referenceSpeedMax": 80.3,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 1491,
+              "max": 1491
+            },
+            "networkEdges": 110,
+            "activeEdges": 16,
+            "simSpeedKmh": 48.62926103516249,
+            "carCrossings": 16,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館港線",
+            "referenceSections": 1,
+            "referenceSpeedMin": 10.4,
+            "referenceSpeedMax": 12.9,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 824,
+              "max": 824
+            },
+            "networkEdges": 6,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館漁港線",
+            "referenceSections": 1,
+            "referenceSpeedMin": 21.6,
+            "referenceSpeedMax": 23.9,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 148,
+              "max": 148
+            },
+            "networkEdges": 98,
+            "activeEdges": 35,
+            "simSpeedKmh": 29.415527285116816,
+            "carCrossings": 49,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館空港インター線",
+            "referenceSections": 1,
+            "referenceSpeedMin": 39.9,
+            "referenceSpeedMax": 42.1,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 513,
+              "max": 513
+            },
+            "networkEdges": 126,
+            "activeEdges": 66,
+            "simSpeedKmh": 29.42454777415042,
+            "carCrossings": 105,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館空港線",
+            "referenceSections": 2,
+            "referenceSpeedMin": 23,
+            "referenceSpeedMax": 41.4,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 918,
+              "max": 918
+            },
+            "networkEdges": 201,
+            "activeEdges": 175,
+            "simSpeedKmh": 29.563445467941467,
+            "carCrossings": 241,
+            "busCrossings": 0
+          },
+          {
+            "name": "函館臨空工業団地線",
+            "referenceSections": 2,
+            "referenceSpeedMin": 32.3,
+            "referenceSpeedMax": 34.6,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 410,
+              "max": 410
+            },
+            "networkEdges": 224,
+            "activeEdges": 120,
+            "simSpeedKmh": 29.510635052977854,
+            "carCrossings": 651,
+            "busCrossings": 12
+          },
+          {
+            "name": "国道227号",
+            "referenceSections": 2,
+            "referenceSpeedMin": 28.7,
+            "referenceSpeedMax": 35,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 1905,
+              "max": 1905
+            },
+            "networkEdges": 528,
+            "activeEdges": 300,
+            "simSpeedKmh": 40.131323335232075,
+            "carCrossings": 1155,
+            "busCrossings": 0
+          },
+          {
+            "name": "国道278号",
+            "referenceSections": 16,
+            "referenceSpeedMin": 15.1,
+            "referenceSpeedMax": 62.4,
+            "referenceHourly": {
+              "sites": 10,
+              "min": 68,
+              "max": 1389
+            },
+            "networkEdges": 732,
+            "activeEdges": 299,
+            "simSpeedKmh": 27.410544166544977,
+            "carCrossings": 436,
+            "busCrossings": 93
+          },
+          {
+            "name": "国道279号",
+            "referenceSections": 3,
+            "referenceSpeedMin": 6.2,
+            "referenceSpeedMax": 23.1,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 540,
+              "max": 540
+            },
+            "networkEdges": 143,
+            "activeEdges": 114,
+            "simSpeedKmh": 25.51484144858111,
+            "carCrossings": 412,
+            "busCrossings": 35
+          },
+          {
+            "name": "国道5号",
+            "referenceSections": 11,
+            "referenceSpeedMin": 16.8,
+            "referenceSpeedMax": 56.7,
+            "referenceHourly": {
+              "sites": 9,
+              "min": 449,
+              "max": 2449
+            },
+            "networkEdges": 840,
+            "activeEdges": 759,
+            "simSpeedKmh": 36.894496835915376,
+            "carCrossings": 4856,
+            "busCrossings": 10
+          },
+          {
+            "name": "椴法華港線",
+            "referenceSections": 2,
+            "referenceSpeedMin": 13.2,
+            "referenceSpeedMax": 34.4,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 100,
+              "max": 100
+            },
+            "networkEdges": 0,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "立待岬函館停車場線",
+            "referenceSections": 1,
+            "referenceSpeedMin": 29,
+            "referenceSpeedMax": 29,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 34,
+              "max": 34
+            },
+            "networkEdges": 56,
+            "activeEdges": 18,
+            "simSpeedKmh": 19.215786781203683,
+            "carCrossings": 16,
+            "busCrossings": 3
+          },
+          {
+            "name": "米原古川線",
+            "referenceSections": 1,
+            "referenceSpeedMin": 43,
+            "referenceSpeedMax": 44.1,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 121,
+              "max": 121
+            },
+            "networkEdges": 154,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "臼尻豊崎線",
+            "referenceSections": 2,
+            "referenceSpeedMin": 28.8,
+            "referenceSpeedMax": 35.3,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 136,
+              "max": 136
+            },
+            "networkEdges": 0,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "蛾眉野原木線",
+            "referenceSections": 1,
+            "referenceSpeedMin": 21.5,
+            "referenceSpeedMax": 21.5,
+            "referenceHourly": {
+              "sites": 1,
+              "min": 23,
+              "max": 23
+            },
+            "networkEdges": 0,
+            "activeEdges": 0,
+            "simSpeedKmh": null,
+            "carCrossings": 0,
+            "busCrossings": 0
+          },
+          {
+            "name": "赤川函館線",
+            "referenceSections": 4,
+            "referenceSpeedMin": 19.3,
+            "referenceSpeedMax": 33.9,
+            "referenceHourly": {
+              "sites": 3,
+              "min": 1199,
+              "max": 1906
+            },
+            "networkEdges": 640,
+            "activeEdges": 470,
+            "simSpeedKmh": 30.088788216504447,
+            "carCrossings": 4044,
+            "busCrossings": 115
+          }
+        ],
+        "measuredEdges": 24080
+      },
+      "ids": [
+        1
+      ],
+      "names": [
+        "バスの運賃を下げる"
+      ],
+      "cost": 1,
+      "seed": 42,
+      "clock": "08:00",
+      "duration": 300,
+      "requested": 2340,
+      "unreachable": 0,
+      "odHash": 4177844820,
+      "bus": 8.88888888888889,
+      "expectedBus": 8.204178705134883,
+      "choiceMetrics": {
+        "regions": [
+          {
+            "n": 172,
+            "bus": 11,
+            "probability": 8.92852004197402
+          },
+          {
+            "n": 667,
+            "bus": 74,
+            "probability": 59.94139667387443
+          },
+          {
+            "n": 440,
+            "bus": 29,
+            "probability": 20.48516545038871
+          },
+          {
+            "n": 544,
+            "bus": 38,
+            "probability": 41.643974566372684
+          },
+          {
+            "n": 517,
+            "bus": 56,
+            "probability": 60.97872496754635
+          },
+          {
+            "n": 0,
+            "bus": 0,
+            "probability": 0
+          }
+        ],
+        "purposes": [
+          {
+            "n": 853,
+            "bus": 29,
+            "probability": 31.915476260867006
+          },
+          {
+            "n": 368,
+            "bus": 55,
+            "probability": 51.65056759320809
+          },
+          {
+            "n": 564,
+            "bus": 75,
+            "probability": 61.62740641573695
+          },
+          {
+            "n": 295,
+            "bus": 19,
+            "probability": 16.780135765252393
+          },
+          {
+            "n": 260,
+            "bus": 30,
+            "probability": 30.004195665091785
+          }
+        ],
+        "schoolSurvey": {
+          "summer": {
+            "bus": 83,
+            "car": 85
+          },
+          "winter": {
+            "bus": 163,
+            "car": 165
+          }
+        },
+        "method": "regional and PT purpose relative odds (public transport proxy, capped 0.5–2), relative odds retained; global intercept fitted to citywide two-mode share",
+        "calibration": {
+          "source": "函館市地域公共交通計画 (2024), 図5-2, 2019 PT",
+          "sourceUrl": "https://www.city.hakodate.hokkaido.jp/docs/2024020700137/file_contents/keikaku.pdf#page=55",
+          "busShare": 5,
+          "carShare": 68.4,
+          "target": 0.06811989100817438,
+          "date": "2026-12-04",
+          "start": "08:00",
+          "seconds": 300,
+          "seed": 42,
+          "method": "expected share intercept calibration",
+          "globalBusBias": 1.3967774048429518
+        }
+      },
+      "congestion": 6.836749779843287,
+      "co2": 431.9908622617393,
+      "travel": 2.1064449917898194,
+      "wait": 1.5359221958109337,
+      "completed": 406,
+      "boarded": 25,
+      "slowSamples": 31908,
+      "allSamples": 466713,
+      "entry": {
+        "selected": 2132,
+        "entered": 2127,
+        "everQueued": 84,
+        "waiting": 5,
+        "peakWaiting": 12,
+        "waitSeconds": 838,
+        "maxWaitSeconds": 57,
+        "roadTravelSeconds": 51220,
+        "completedEntryWaitSeconds": 93,
+        "regions": {
+          "0": {
+            "selected": 161,
+            "entered": 161,
+            "waiting": 0,
+            "peakWaiting": 3,
+            "waitSeconds": 94.5
+          },
+          "1": {
+            "selected": 593,
+            "entered": 590,
+            "waiting": 3,
+            "peakWaiting": 9,
+            "waitSeconds": 383.5
+          },
+          "2": {
+            "selected": 411,
+            "entered": 411,
+            "waiting": 0,
+            "peakWaiting": 3,
+            "waitSeconds": 166.5
+          },
+          "3": {
+            "selected": 506,
+            "entered": 504,
+            "waiting": 2,
+            "peakWaiting": 4,
+            "waitSeconds": 36
+          },
+          "4": {
+            "selected": 461,
+            "entered": 461,
+            "waiting": 0,
+            "peakWaiting": 3,
+            "waitSeconds": 157.5
+          }
+        },
+        "queuedCount": 5,
+        "active": 1721,
+        "completed": 406,
+        "pendingWaitSeconds": 220,
+        "oldestWaitSeconds": 56,
+        "meanEntryWaitSeconds": 0.3939821344616831,
+        "meanCompletedRoadSeconds": 126.1576354679803,
+        "meanCompletedEntryWaitSeconds": 0.229064039408867,
+        "balanced": true,
+        "hotspots": [
+          {
+            "edge": 20992,
+            "from": [
+              140.7415372,
+              41.8064571
+            ],
+            "to": [
+              140.7414421,
+              41.8059073
+            ],
+            "waiting": 2,
+            "waitSeconds": 100
+          },
+          {
+            "edge": 36006,
+            "from": [
+              140.7649139,
+              41.8122094
+            ],
+            "to": [
+              140.765038,
+              41.8121695
+            ],
+            "waiting": 2,
+            "waitSeconds": 86
+          },
+          {
+            "edge": 67973,
+            "from": [
+              140.7405919,
+              41.777672
+            ],
+            "to": [
+              140.7404677,
+              41.7775682
+            ],
+            "waiting": 1,
+            "waitSeconds": 34
+          }
+        ]
+      },
+      "passengers": {
+        "requested": 208,
+        "boarded": 25,
+        "completed": 1,
+        "unfinishedExit": 0,
+        "waitSeconds": 2303.8832937164007,
+        "rideSeconds": 211,
+        "denied": 0,
+        "uniqueDenied": 0,
+        "accessSeconds": 151.61670628359934,
+        "stops": {
+          "[\"41E\",\"昭和小学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41C\",\"五稜郭［カラオケ館前］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"杉並町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"21\",\"湯川中学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43F\",\"元町［函館市］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"95\",\"棒二森屋前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"函館自動車学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16A\",\"稲荷神社前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"72\",\"中央小学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"61\",\"函館バスセンター\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"33\",\"松風町［そよかぜ前］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"74\",\"新都市病院前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73\",\"湯倉神社前4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43\",\"中の橋\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"千歳町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55\",\"松風町［成田山前］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"62\",\"五稜郭8\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"30\",\"中央病院前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"33B\",\"亀田中学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"68\",\"千代台\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"昭和二丁目\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"千代台\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55A\",\"富岡\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"12\",\"テーオーデパート前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41A\",\"湯川温泉電停前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73A\",\"日吉町一丁目\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"70A\",\"新都市病院正門前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"60A\",\"本通中学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"25\",\"亀田支所前2\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"21\",\"学園前［函館ラ・サール高］\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"昭和橋\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"76\",\"函館高専前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"柏木町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55G\",\"昭和一丁目［函館市］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"60B\",\"函館駅前7\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55\",\"棒二森屋前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43F\",\"公会堂前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"11\",\"湯川中学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"82\",\"五稜郭8\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"83\",\"合同庁舎前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"67\",\"中央小学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"国立病院前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73A\",\"学園前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"12\",\"湯川団地中央\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16A\",\"花園町6\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41E\",\"昭和二丁目\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"96\",\"湯川3丁目\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"60A\",\"農住団地中央通\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"30\",\"函館高等支援学校（構内）\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"74\",\"昭和ターミナル\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"五稜郭4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43C\",\"十字街\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"7E\",\"湯倉神社前4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"70A\",\"石川学園台\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"30A\",\"医師会病院前\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41C\",\"五稜郭病院前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"76\",\"電話交換局前\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43\",\"大縄町［高砂通］\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"堀川町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"12\",\"新世橋\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"五稜郭［五稜郭ビル前］\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"昭和営業所\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"21\",\"日吉町一丁目\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"25\",\"函館駅前7\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55G\",\"昭和Ｔ［村瀬鉄工所前］\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"95\",\"函館駅前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73\",\"電話交換局前\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"7B\",\"亀田支所前4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43F\",\"弥生町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"60A\",\"吉田眼科病院\"]": {
+            "boarded": 2,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"堀川町中通\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43\",\"昭和通\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"67\",\"亀田支所前5\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73A\",\"湯川中学校前\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"深堀町\"]": {
+            "boarded": 2,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41A\",\"湯倉神社前3\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16A\",\"団地通\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"深堀町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55A\",\"亀田支所前1\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"62\",\"五稜郭病院前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"11\",\"湯倉神社前4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"70A\",\"北美原クリニック前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41E\",\"昭和営業所\"]": {
+            "boarded": 2,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"68\",\"桐花通中央\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73\",\"函館高専前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"25\",\"富岡\"]": {
+            "boarded": 2,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"昭和橋\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"21\",\"花園町4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43F\",\"幸坂\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"昭和一丁目［函館市］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"12\",\"湯川団地北口［セブンイレブン］\"]": {
+            "boarded": 2,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"82\",\"杉並町\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43C\",\"西高校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"43\",\"若松町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"30\",\"NCV函館センター\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"12\",\"宮前町［家具ムロザキ前］\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41\",\"ポリテクセンター函館\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16A\",\"ポリテクセンター函館\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"72\",\"神山通\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"74\",\"亀田中学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"83\",\"中の橋\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"55\",\"函館駅前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41C\",\"市立函館高校前\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"73A\",\"湯倉神社前4\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"33\",\"函館バスセンター\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"85\",\"的場町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"12\",\"上湯川小学校下\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41A\",\"湯川中学校前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"76\",\"湯倉神社前5\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"70A\",\"石川町中央\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"33B\",\"亀田支所前2\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"21\",\"花園団地通\"]": {
+            "boarded": 0,
+            "alighted": 1,
+            "visits": 1
+          },
+          "[\"43F\",\"入舟町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"60A\",\"本通小学校裏\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"30\",\"昭和橋\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"国立病院前\"]": {
+            "boarded": 1,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"16\",\"テーオーデパート前\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"41\",\"花園町3\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"47\",\"千歳町\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"25\",\"松風町［そよかぜ前］\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          },
+          "[\"51\",\"函館駅前5\"]": {
+            "boarded": 0,
+            "alighted": 0,
+            "visits": 1
+          }
+        },
+        "loads": {
+          "11": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "12": {
+            "samples": 6,
+            "sum": 5,
+            "max": 2
+          },
+          "16": {
+            "samples": 7,
+            "sum": 3,
+            "max": 1
+          },
+          "21": {
+            "samples": 5,
+            "sum": 3,
+            "max": 1
+          },
+          "25": {
+            "samples": 4,
+            "sum": 2,
+            "max": 2
+          },
+          "30": {
+            "samples": 4,
+            "sum": 0,
+            "max": 0
+          },
+          "33": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "41": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "43": {
+            "samples": 4,
+            "sum": 3,
+            "max": 1
+          },
+          "47": {
+            "samples": 7,
+            "sum": 0,
+            "max": 0
+          },
+          "51": {
+            "samples": 1,
+            "sum": 0,
+            "max": 0
+          },
+          "55": {
+            "samples": 3,
+            "sum": 0,
+            "max": 0
+          },
+          "61": {
+            "samples": 1,
+            "sum": 0,
+            "max": 0
+          },
+          "62": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "67": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "68": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "72": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "73": {
+            "samples": 3,
+            "sum": 2,
+            "max": 1
+          },
+          "74": {
+            "samples": 3,
+            "sum": 0,
+            "max": 0
+          },
+          "76": {
+            "samples": 3,
+            "sum": 2,
+            "max": 1
+          },
+          "82": {
+            "samples": 2,
+            "sum": 1,
+            "max": 1
+          },
+          "83": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "85": {
+            "samples": 7,
+            "sum": 4,
+            "max": 2
+          },
+          "95": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "96": {
+            "samples": 1,
+            "sum": 0,
+            "max": 0
+          },
+          "41E": {
+            "samples": 3,
+            "sum": 2,
+            "max": 2
+          },
+          "41C": {
+            "samples": 3,
+            "sum": 1,
+            "max": 1
+          },
+          "43F": {
+            "samples": 5,
+            "sum": 2,
+            "max": 1
+          },
+          "16A": {
+            "samples": 4,
+            "sum": 0,
+            "max": 0
+          },
+          "33B": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "55A": {
+            "samples": 2,
+            "sum": 1,
+            "max": 1
+          },
+          "41A": {
+            "samples": 3,
+            "sum": 0,
+            "max": 0
+          },
+          "73A": {
+            "samples": 4,
+            "sum": 2,
+            "max": 1
+          },
+          "70A": {
+            "samples": 4,
+            "sum": 0,
+            "max": 0
+          },
+          "60A": {
+            "samples": 4,
+            "sum": 4,
+            "max": 2
+          },
+          "55G": {
+            "samples": 2,
+            "sum": 1,
+            "max": 1
+          },
+          "60B": {
+            "samples": 1,
+            "sum": 0,
+            "max": 0
+          },
+          "43C": {
+            "samples": 2,
+            "sum": 0,
+            "max": 0
+          },
+          "7E": {
+            "samples": 1,
+            "sum": 0,
+            "max": 0
+          },
+          "30A": {
+            "samples": 1,
+            "sum": 1,
+            "max": 1
+          },
+          "7B": {
+            "samples": 1,
+            "sum": 0,
+            "max": 0
+          }
+        },
+        "walking": 12,
+        "atStop": 171,
+        "pendingWaitSeconds": 22192.49751393099,
+        "waiting": 183,
+        "onboard": 24
+      },
+      "emissions": {
+        "parameters": {
+          "source": "MLIT 2009, PDF p12",
+          "minSpeed": 5,
+          "maxSpeed": 80,
+          "idleOnlyKgPerHour": {
+            "car": 0.8,
+            "bus": 2.5
+          }
+        },
+        "method": "MLIT 2009 direction-specific edge average speed over run; distance factor includes traffic delay; no separate acceleration or idle addition except zero-distance edges (assumed rate). Not local fleet calibration.",
+        "car": {
+          "km": 2121.2176684761703,
+          "vehicleSeconds": 282902.5,
+          "idleSeconds": 19545,
+          "movingKg": 391.3603384229257,
+          "idleKg": 0,
+          "accelerationKg": 0,
+          "clampedEdges": 226,
+          "totalKg": 391.3603384229257
+        },
+        "bus": {
+          "km": 57.78853541234346,
+          "vehicleSeconds": 12944,
+          "idleSeconds": 5784,
+          "movingKg": 40.63052383881364,
+          "idleKg": 0,
+          "accelerationKg": 0,
+          "clampedEdges": 95,
+          "totalKg": 40.63052383881364
+        },
+        "totalKg": 431.9908622617393
+      },
+      "infra": {
+        "baselineTargets": {
+          "right": [
+            68866,
+            41711,
+            67950,
+            77627,
+            33885,
+            73474,
+            67857,
+            53915,
+            67956,
+            42676,
+            65488,
+            72790,
+            40174,
+            63475,
+            73440,
+            21207,
+            33880,
+            45070,
+            53773,
+            60973
+          ],
+          "detour": [
+            7801,
+            53688,
+            60937,
+            67972,
+            63452,
+            35933,
+            68866,
+            67971,
+            40068,
+            35938,
+            20994,
+            21107,
+            7785,
+            36868,
+            77615,
+            77637,
+            68641,
+            35915,
+            40412,
+            40066,
+            33858,
+            67941,
+            550,
+            67961,
+            33877,
+            36806,
+            78448,
+            21012,
+            21338,
+            68717,
+            55000,
+            61511,
+            77883,
+            20996,
+            33781,
+            53687,
+            35937,
+            77624,
+            33895,
+            53194,
+            49951,
+            36848,
+            36005,
+            77847,
+            33815,
+            67899,
+            53913,
+            33770,
+            22899,
+            33835,
+            53683,
+            12085,
+            63435,
+            580,
+            19546,
+            87444,
+            67897,
+            33838,
+            41627,
+            36805
+          ]
+        },
+        "rightLaneEdges": [],
+        "rightLaneVehicles": 0,
+        "invalidLaneVehicles": 0,
+        "detourTargets": [],
+        "detour": {
+          "changedEvents": 0,
+          "changedPatterns": 0,
+          "addedMetersAcrossEvents": 0,
+          "removedTargetTraversals": 0,
+          "activeWindowChangedEvents": 0
+        },
+        "assumptions": "基準低速時間上位の幹線を対象。右折専用車線は進入路全長の近似。迂回は停留所を残し1区間を変更、距離上限1.6倍・2.5km、時刻表は変更なし。"
+      },
+      "rightLaneVehicleSteps": 0,
+      "invalidLaneVehicleSteps": 0,
+      "assessment": {
+        "metric": "congestion",
+        "achieved": false,
+        "target": 6.77754557720669,
+        "change": -3.1614068266501074,
+        "primary": {
+          "metric": "congestion",
+          "achieved": false,
+          "target": 6.77754557720669,
+          "change": -3.1614068266501074
+        },
+        "guard": {
+          "metric": "bus",
+          "achieved": true,
+          "target": 5.730769230769231,
+          "change": 39.59731543624162
+        }
+      },
+      "checks": {
+        "duration": true,
+        "odSame": true,
+        "entryBalance": true,
+        "passengerBalance": true,
+        "red": true,
+        "overlap": true,
+        "rightLane": true,
+        "congestion": true,
+        "travel": true,
+        "bus": true,
+        "wait": true,
+        "co2": true,
+        "range": true,
+        "unreachable": true
+      },
+      "pass": true,
+      "elapsedMs": 6879
+    }
+  ]
+}

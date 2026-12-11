@@ -1,0 +1,22 @@
+{
+  "scope": "Chromium about:blank; simulated localStorage and reload; actual browser JSON download/upload. Direct file test reported separately.",
+  "checks": {
+    "initial_not_passed": true,
+    "write_failure_visible": true,
+    "write_success": true,
+    "reload_required": true,
+    "reload_recognized": true,
+    "filename": true,
+    "wrong_name_rejected": true,
+    "verified": true,
+    "report_passed": true,
+    "reset_only_own_key": true,
+    "no_errors": true
+  },
+  "errors": [],
+  "directFile": {
+    "opened": false,
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/rc4_work/v100rc4/%E5%AE%9F%E6%A9%9F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF.html\nCall log:\n  - navigating to \"file:///mnt/data/rc4_work/v100rc4/%E5%AE%9F%E6%A9%9F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF.html\", waiting until \"domcontentloaded\"\n"
+  },
+  "passed": true
+}

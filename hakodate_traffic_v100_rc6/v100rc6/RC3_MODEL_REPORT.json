@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0-rc3",
+  "modelCases": 23,
+  "allModelChecksPassed": true,
+  "repeatedBaselineMatches": true,
+  "caseFiles": [
+    "tests/results/rc3-4-1-1.json",
+    "tests/results/rc3-5-0.8-1.json",
+    "tests/results/rc3-5-1-0.8.json",
+    "tests/results/rc3-5-1-1.2.json",
+    "tests/results/rc3-5-1.2-1.json",
+    "tests/results/runs-3.json"
+  ],
+  "referenceRoads": 23,
+  "referenceRoadsWithSpeedComparison": 16,
+  "referenceRoadsWithinRange": 6,
+  "confirmedObservationLocations": 0,
+  "priorPolicyCombinations": 27,
+  "priorMissionSuccess4Percent": 12,
+  "limitations": [
+    "道路名単位の参考比較のみ。実測地点・方向・時間窓の確定照合なし。区間中点通過数は道路全体の合計で、観測地点の時間交通量と直接比較不可。",
+    "増便で乗車者平均待ち時間は基準と同じ。5分の観測と乗車者限定指標の制約。",
+    "CO2は内部算定式の集計整合性のみ確認。原典・実測との照合未完了。",
+    "全27施策の結果は前版の計算結果を再利用。RC3で全件再走行は未実施。",
+    "実機起動・実時間20分・人による予備実験未実施。",
+    "感度分析は検証用の仮定変更、補正項固定。配布モデルは変更なし。"
+  ]
+}

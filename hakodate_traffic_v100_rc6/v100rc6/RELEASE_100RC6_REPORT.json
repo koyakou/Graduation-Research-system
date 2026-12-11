@@ -1,0 +1,74 @@
+{
+  "release": "1.0.0-rc6",
+  "runtime": "1.0.0-rc4+0.7.0-final",
+  "base": "1.0.0-rc5",
+  "byteIdenticalToRC5": {
+    "index.html": true,
+    "実機チェック.html": true,
+    "暗号化バックアップ.html": true,
+    "source/hakodate_roads_raw.json": true
+  },
+  "changes": [
+    "admin B2 exposure analysis and CSV; completed records only",
+    "5/10/15-minute actual simulation validation",
+    "research-only morning frequency candidate, not integrated",
+    "player and researcher manuals and model specification"
+  ],
+  "tests": {
+    "browser": {
+      "passed": true,
+      "checks": 85,
+      "scope": "Chromium about:blank with exact bundled HTML/scripts and simulated localStorage; actual 300s traffic runs with actual map redraw enabled; 20-minute clock accelerated; synthetic survey answers. Direct file navigation blocked by environment.",
+      "externalRequests": 0,
+      "pageErrors": 0,
+      "runTimesMs": [
+        7272,
+        3177,
+        2750,
+        3322
+      ]
+    },
+    "admin": {
+      "passed": true,
+      "checks": 39,
+      "scope": "synthetic 12 participant records, actual admin HTML/scripts; no actual participant data"
+    },
+    "client": {
+      "passed": true,
+      "checks": 53
+    },
+    "crypto": {
+      "passed": true,
+      "checks": 22
+    },
+    "csv": {
+      "passed": true,
+      "checks": 20
+    },
+    "syntax": {
+      "passed": true,
+      "scripts": 42
+    },
+    "wait": {
+      "passed": true,
+      "snapshots": 6,
+      "runs": 2,
+      "scope": "Actual simulation steps; 08:00, seed 42; snapshots at 5, 10, 15 simulated minutes; not the player mission duration."
+    },
+    "frequencyCandidate": {
+      "passed": true,
+      "checks": 9,
+      "scope": "Research-only morning gap priority ×4 for 07:30–08:30; no runtime change; same daily additional event count, not fleet or driver scheduling."
+    }
+  },
+  "limitations": [
+    "Windows direct file launch, real 20-minute experiment and actual participants not verified",
+    "browser storage and survey answers simulated, accelerated clock",
+    "plain JSON/localStorage/CSV remain unencrypted; actual browser crypto file roundtrip and Excel not tested",
+    "real traffic observation points and calibration not resolved",
+    "physical bus lane and morning-priority frequency prototype not integrated",
+    "all 27 combinations not rerun this release; player byte-identical",
+    "ethics approval and final conditions require supervisor confirmation",
+    "exposure groups are descriptive, not causal"
+  ]
+}

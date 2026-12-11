@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "bundled_game_no_server": true,
+    "title_flow": true,
+    "title_start_in_view": true,
+    "invalid_number_rejected": true,
+    "number_1": true,
+    "pre_15_plus_8": true,
+    "draft_persisted": true,
+    "pre_saved_local": true,
+    "fixed_mission": true,
+    "tutorial_phase": true,
+    "tutorial_next": true,
+    "tutorial_last": true,
+    "tutorial_back": true,
+    "map_zoom": true,
+    "map_stop_toggle": true,
+    "map_fit": true,
+    "map_wide": true,
+    "map_normal": true
+  },
+  "errors": [],
+  "externalRequests": [],
+  "scope": "Chromium about:blank with exact bundled HTML/scripts and simulated localStorage; actual 300s traffic runs with intermediate map redraw disabled; screenshots use original draw;  20-minute clock accelerated; synthetic survey answers. Direct file navigation blocked by environment.",
+  "directFile": "not attempted; previous attempt stalled in this environment",
+  "passed": false,
+  "status": "incomplete: tool timeout before baseline completion"
+}

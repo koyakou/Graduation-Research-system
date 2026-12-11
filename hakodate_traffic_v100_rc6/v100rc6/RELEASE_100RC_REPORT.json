@@ -1,0 +1,194 @@
+{
+  "version": "1.0.0-rc1",
+  "status": "release candidate; synthetic/pilot verification only; not approved for real participant study",
+  "base": "0.9.9-experiment",
+  "changes": [
+    "stale localStorage record detection; conflict export and block normal verification",
+    "admin completed-only standard exports; withdrawn records redacted in memory; status-only CSV",
+    "admin ID/time/policy cost/OD/trial log validation and import generation guard",
+    "clarified questionnaire instructions",
+    "Windows verification and data handling instructions"
+  ],
+  "unchanged": {
+    "embeddedScripts": 35,
+    "model": true,
+    "roadData": true,
+    "mission": {
+      "relativeCongestionReduction": 0.04,
+      "busRelativeDecreaseLimit": 0.1
+    },
+    "budget": 5,
+    "maxTrials": 3,
+    "playLimitSeconds": 1200,
+    "preQuestions": 15,
+    "postQuestions": 18,
+    "knowledgeQuestionsEach": 8
+  },
+  "tests": {
+    "browser": {
+      "passed": true,
+      "count": 66,
+      "report": "TEST_REPORT.json"
+    },
+    "client": {
+      "passed": true,
+      "count": 44,
+      "report": "CLIENT_TEST_REPORT.json"
+    },
+    "admin": {
+      "passed": true,
+      "count": 28,
+      "report": "ADMIN_MULTI_REPORT.json"
+    },
+    "direct": {
+      "passed": false,
+      "count": 0,
+      "report": "DIRECT_BROWSER_REPORT.json"
+    },
+    "syntax": {
+      "passed": true,
+      "gameScripts": 38,
+      "adminScripts": 2
+    },
+    "network": {
+      "removed": true,
+      "replacementValid": true,
+      "replacementDirections": 8,
+      "busMapValid": true,
+      "busLinkCount": 10184,
+      "identityConflict": 0,
+      "attrMismatch": 0,
+      "attributes": {
+        "matched": 97734,
+        "laneTagged": 12155,
+        "speedTagged": 14221,
+        "laneChanged": 2700,
+        "speedChanged": 4295,
+        "laneCapped": 2,
+        "evenSplit": 8928,
+        "bridge": 747,
+        "tunnel": 73,
+        "layer": 792
+      },
+      "busTagConflictRoutes": [
+        "3"
+      ],
+      "busTagConflictEvents": 88,
+      "network": {
+        "nodes": 48512,
+        "edges": 106169,
+        "invalid": 0,
+        "adjMismatch": 0,
+        "duplicate": 0,
+        "deadEnds": 22,
+        "components": 145,
+        "largestComponent": 47593,
+        "signalsRegistered": 951,
+        "signalsMatched": 951,
+        "signalsMissing": 0,
+        "midblock": 223
+      },
+      "directed": {
+        "strongComponents": 445,
+        "largestStrongComponent": 47315,
+        "outsideLargest": 1197,
+        "singletonComponents": 312
+      },
+      "pass": true
+    },
+    "rules": {
+      "network": {
+        "nodes": 48512,
+        "edges": 106169,
+        "invalid": 0,
+        "adjMismatch": 0,
+        "duplicate": 0,
+        "deadEnds": 22,
+        "components": 145,
+        "largestComponent": 47593,
+        "signalsRegistered": 951,
+        "signalsMatched": 951,
+        "signalsMissing": 0,
+        "midblock": 223
+      },
+      "directed": {
+        "strongComponents": 445,
+        "largestStrongComponent": 47315,
+        "outsideLargest": 1197,
+        "singletonComponents": 312
+      },
+      "rules": [
+        {
+          "id": 11935203,
+          "kind": "only_left_turn",
+          "pairs": 2,
+          "forbidden": 1,
+          "wrong": 0,
+          "routeTests": 2,
+          "routeMissing": 0
+        },
+        {
+          "id": 20636206,
+          "kind": "only_straight_on",
+          "pairs": 3,
+          "forbidden": 2,
+          "wrong": 0,
+          "routeTests": 3,
+          "routeMissing": 0
+        },
+        {
+          "id": 13970955,
+          "kind": "only_straight_on",
+          "pairs": 2,
+          "forbidden": 1,
+          "wrong": 0,
+          "routeTests": 2,
+          "routeMissing": 0
+        },
+        {
+          "id": 13970956,
+          "kind": "only_straight_on",
+          "pairs": 2,
+          "forbidden": 1,
+          "wrong": 0,
+          "routeTests": 2,
+          "routeMissing": 0
+        },
+        {
+          "id": 6244193,
+          "kind": "no_right_turn",
+          "pairs": 3,
+          "forbidden": 1,
+          "wrong": 0,
+          "routeTests": 3,
+          "routeMissing": 0
+        },
+        {
+          "id": 6280327,
+          "kind": "no_right_turn",
+          "pairs": 3,
+          "forbidden": 1,
+          "wrong": 0,
+          "routeTests": 3,
+          "routeMissing": 0
+        }
+      ],
+      "events": 3675,
+      "routes": 87,
+      "invalid": []
+    }
+  },
+  "limitations": [
+    "Windows and direct file:// launch unverified; Linux Chromium direct navigation blocked by administrator policy",
+    "browser tests used simulated localStorage and accelerated 20-minute clock; actual 300s model runs",
+    "multi-tab conflict detection is not atomic mutual exclusion",
+    "JSON not encrypted or tamper-proof; approved storage and researcher procedure required",
+    "old roads 4516 segments, bus route 3 access conflict 4 directions, one incomplete U-turn restriction remain",
+    "all 27 policy combinations and all 87 representative physical drives not rerun in RC1; model unchanged",
+    "teacher approval and actual pilot required before final release"
+  ],
+  "files": {
+    "index.html": "8456335b81e639c0f58f3d3b74cdfe3e50b184dbd88442ff7311ebdb301496de",
+    "admin.html": "dc36dcc634e58fc468c797778e2ab9f283ba992aebdf1d9d3515d54ce2c651bc"
+  }
+}

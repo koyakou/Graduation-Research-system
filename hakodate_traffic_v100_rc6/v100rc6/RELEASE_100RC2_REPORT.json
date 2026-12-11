@@ -1,0 +1,211 @@
+{
+  "version": "1.0.0-rc2",
+  "base": "1.0.0-rc1",
+  "status": "release candidate, synthetic/pilot verification only",
+  "changes": [
+    "storage write/read/delete probe before participant start",
+    "initial write failure blocks survey; retained record can be exported and retried",
+    "restore and resume require successful persistence",
+    "survey submission waits for storage retry; pre-survey withdrawal remains available",
+    "conflicted record frozen after detection, ongoing simulation and timer stopped on detection",
+    "standalone preflight HTML for direct launch, storage reload, JSON download and verification",
+    "updated version and storage namespace; no RC1 record migration"
+  ],
+  "unchanged": {
+    "embeddedScripts": 35,
+    "model": true,
+    "roadData": true,
+    "mission": {
+      "relativeCongestionReduction": 0.04,
+      "busRelativeDecreaseLimit": 0.1
+    },
+    "budget": 5,
+    "maxTrials": 3,
+    "playLimitSeconds": 1200,
+    "preQuestions": 15,
+    "postQuestions": 18,
+    "knowledgeQuestionsEach": 8
+  },
+  "tests": {
+    "browser": {
+      "report": "TEST_REPORT.json",
+      "passed": true,
+      "count": 66
+    },
+    "client": {
+      "report": "CLIENT_TEST_REPORT.json",
+      "passed": true,
+      "count": 53
+    },
+    "admin": {
+      "report": "ADMIN_MULTI_REPORT.json",
+      "passed": true,
+      "count": 28
+    },
+    "preflight": {
+      "report": "PREFLIGHT_TEST_REPORT.json",
+      "passed": true,
+      "count": 11
+    },
+    "storageFailureBrowser": {
+      "report": "STORAGE_FAILURE_BROWSER_REPORT.json",
+      "passed": true,
+      "count": 8
+    },
+    "direct": {
+      "report": "DIRECT_BROWSER_REPORT.json",
+      "passed": false,
+      "count": 0
+    },
+    "syntax": {
+      "passed": true,
+      "count": 41
+    },
+    "network": {
+      "removed": true,
+      "replacementValid": true,
+      "replacementDirections": 8,
+      "busMapValid": true,
+      "busLinkCount": 10184,
+      "identityConflict": 0,
+      "attrMismatch": 0,
+      "attributes": {
+        "matched": 97734,
+        "laneTagged": 12155,
+        "speedTagged": 14221,
+        "laneChanged": 2700,
+        "speedChanged": 4295,
+        "laneCapped": 2,
+        "evenSplit": 8928,
+        "bridge": 747,
+        "tunnel": 73,
+        "layer": 792
+      },
+      "busTagConflictRoutes": [
+        "3"
+      ],
+      "busTagConflictEvents": 88,
+      "network": {
+        "nodes": 48512,
+        "edges": 106169,
+        "invalid": 0,
+        "adjMismatch": 0,
+        "duplicate": 0,
+        "deadEnds": 22,
+        "components": 145,
+        "largestComponent": 47593,
+        "signalsRegistered": 951,
+        "signalsMatched": 951,
+        "signalsMissing": 0,
+        "midblock": 223
+      },
+      "directed": {
+        "strongComponents": 445,
+        "largestStrongComponent": 47315,
+        "outsideLargest": 1197,
+        "singletonComponents": 312
+      },
+      "pass": true
+    },
+    "rules": {
+      "network": {
+        "nodes": 48512,
+        "edges": 106169,
+        "invalid": 0,
+        "adjMismatch": 0,
+        "duplicate": 0,
+        "deadEnds": 22,
+        "components": 145,
+        "largestComponent": 47593,
+        "signalsRegistered": 951,
+        "signalsMatched": 951,
+        "signalsMissing": 0,
+        "midblock": 223
+      },
+      "directed": {
+        "strongComponents": 445,
+        "largestStrongComponent": 47315,
+        "outsideLargest": 1197,
+        "singletonComponents": 312
+      },
+      "rules": [
+        {
+          "id": 11935203,
+          "kind": "only_left_turn",
+          "pairs": 2,
+          "forbidden": 1,
+          "wrong": 0,
+          "routeTests": 2,
+          "routeMissing": 0
+        },
+        {
+          "id": 20636206,
+          "kind": "only_straight_on",
+          "pairs": 3,
+          "forbidden": 2,
+          "wrong": 0,
+          "routeTests": 3,
+          "routeMissing": 0
+        },
+        {
+          "id": 13970955,
+          "kind": "only_straight_on",
+          "pairs": 2,
+          "forbidden": 1,
+          "wrong": 0,
+          "routeTests": 2,
+          "routeMissing": 0
+        },
+        {
+          "id": 13970956,
+          "kind": "only_straight_on",
+          "pairs": 2,
+          "forbidden": 1,
+          "wrong": 0,
+          "routeTests": 2,
+          "routeMissing": 0
+        },
+        {
+          "id": 6244193,
+          "kind": "no_right_turn",
+          "pairs": 3,
+          "forbidden": 1,
+          "wrong": 0,
+          "routeTests": 3,
+          "routeMissing": 0
+        },
+        {
+          "id": 6280327,
+          "kind": "no_right_turn",
+          "pairs": 3,
+          "forbidden": 1,
+          "wrong": 0,
+          "routeTests": 3,
+          "routeMissing": 0
+        }
+      ],
+      "events": 3675,
+      "routes": 87,
+      "invalid": []
+    }
+  },
+  "limitations": [
+    "Windows and direct file:// launch unverified; Linux Chromium direct navigation blocked by administrator policy",
+    "browser tests used simulated localStorage and accelerated 20-minute clock; actual 300s model runs",
+    "multi-tab conflict detection is not atomic mutual exclusion",
+    "JSON not encrypted or tamper-proof; approved storage and researcher procedure required",
+    "old roads 4516 segments, bus route 3 access conflict 4 directions, one incomplete U-turn restriction remain",
+    "all 27 policy combinations and all 87 representative physical drives not rerun in RC1; model unchanged",
+    "teacher approval and actual pilot required before final release",
+    "preflight page direct file navigation also blocked by administrator policy; tested with simulated storage/reload and actual browser JSON download/upload",
+    "real-time 20-minute game and real Windows storage/download not verified",
+    "standalone preflight storage is separate from game file storage; its pass does not establish game file storage availability",
+    "initial probe does not guarantee future storage availability; retry and export required if later failure",
+    "no atomic locking; one tab only"
+  ],
+  "files": {
+    "index.html": "6f91d4acd36f17eb54a18ccadf9039f7703536a62507cd3eec0cdbbfc2c19f1d",
+    "admin.html": "3a010d5f6db88774c4a6ee6d69a690f303350ef04f945c1a9424024e9b2075cb",
+    "実機チェック.html": "e22c804972c5cfeb521509233d8626934fcb3387ffb20127f9349b496d5a0bd0"
+  }
+}

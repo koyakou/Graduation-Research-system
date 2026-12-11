@@ -1,0 +1,15 @@
+{
+  "scope": "Chromium about:blank, actual game scripts, simulated storage errors; synthetic answers only",
+  "checks": {
+    "start_failure_stays_title": true,
+    "start_retry_opens_pre": true,
+    "failed_pre_does_not_advance": true,
+    "withdraw_still_available": true,
+    "repeat_failure_stays": true,
+    "retry_advances": true,
+    "pre_record_saved_once": true,
+    "no_errors": true
+  },
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,261 @@
+{
+  "version": "0.9.8-network",
+  "status": "development candidate; not for participant study",
+  "sourceTimestamp": "2026-12-10T01:52:00Z",
+  "network": {
+    "nodes": 48512,
+    "edges": 106169,
+    "invalid": 0,
+    "adjMismatch": 0,
+    "duplicate": 0,
+    "deadEnds": 22,
+    "components": 145,
+    "largestComponent": 47593,
+    "signalsRegistered": 951,
+    "signalsMatched": 951,
+    "signalsMissing": 0,
+    "midblock": 223
+  },
+  "directed": {
+    "strongComponents": 445,
+    "largestStrongComponent": 47315,
+    "outsideLargest": 1197,
+    "singletonComponents": 312
+  },
+  "attributeAudit": {
+    "matched": 97734,
+    "laneTagged": 12155,
+    "speedTagged": 14221,
+    "laneChanged": 2700,
+    "speedChanged": 4295,
+    "laneCapped": 2,
+    "evenSplit": 8928,
+    "bridge": 747,
+    "tunnel": 73,
+    "layer": 792
+  },
+  "legacyAudit": {
+    "legacyCount": 4520,
+    "legacyReplaced": 4,
+    "legacyRetained": 4516,
+    "legacyBusProtected": 139,
+    "legacyEndpointCounts": {
+      "0": 4129,
+      "2": 46,
+      "1": 345
+    },
+    "removedDuplicateDirections": 8,
+    "removedCustomerDirections": 10,
+    "displayRemoved": 4
+  },
+  "gradeCrossingAudit": {
+    "geometricCrossingsWithoutSharedEndpoint": 141,
+    "ambiguousCoordinateEdges": 0,
+    "rawNodeIdentityConflicts": 0,
+    "attributeMismatch": 0
+  },
+  "busTagConflicts": {
+    "directions": 4,
+    "routes": [
+      "3"
+    ],
+    "events": 88,
+    "scope": "8 date/holiday settings; scheduled events with path"
+  },
+  "turnRules": {
+    "implemented": 6,
+    "sourceRelations": 7,
+    "testPairs": 15,
+    "errors": 0,
+    "scheduledEventsChecked": 3675,
+    "routes": 87,
+    "invalidBusPathsForImplementedTurnRules": 0
+  },
+  "calibration": {
+    "target": 0.06811989100817438,
+    "denominator": 2340,
+    "eligible": 1316,
+    "bias": 1.3967774048429518,
+    "expectedBefore": 0.021890516481480455,
+    "expectedAfter": 0.06811989100817435,
+    "realizedBefore": 0.02606837606837607,
+    "realizedAfter": 0.07008547008547009,
+    "regions": [
+      {
+        "name": "西部",
+        "n": 172,
+        "available": 75,
+        "expectedBefore": 0.01373511378042114,
+        "expectedAfter": 0.04288221239814872,
+        "realizedAfter": 0.05232558139534884
+      },
+      {
+        "name": "中央部",
+        "n": 667,
+        "available": 452,
+        "expectedBefore": 0.022842864267252214,
+        "expectedAfter": 0.07380638042527655,
+        "realizedAfter": 0.08695652173913043
+      },
+      {
+        "name": "北部",
+        "n": 440,
+        "available": 178,
+        "expectedBefore": 0.01212661386958167,
+        "expectedAfter": 0.03860830446457038,
+        "realizedAfter": 0.05
+      },
+      {
+        "name": "北東部",
+        "n": 544,
+        "available": 314,
+        "expectedBefore": 0.018843348179852816,
+        "expectedAfter": 0.06264847060653259,
+        "realizedAfter": 0.05330882352941176
+      },
+      {
+        "name": "東央部",
+        "n": 517,
+        "available": 297,
+        "expectedBefore": 0.03489107740371124,
+        "expectedAfter": 0.10005324315013933,
+        "realizedAfter": 0.08897485493230174
+      },
+      {
+        "name": "東部",
+        "n": 0,
+        "available": 0,
+        "expectedBefore": null,
+        "expectedAfter": null,
+        "realizedAfter": null
+      }
+    ]
+  },
+  "policyTests": {
+    "passed": 27,
+    "total": 27,
+    "baselineRuns": 4,
+    "baselineRepeatEqual": true,
+    "odHash": 4177844820,
+    "missionAchieved": 2,
+    "achievingPolicies": [
+      [
+        "バスの運賃を下げる",
+        "道路の車線数を増やす"
+      ],
+      [
+        "バス専用レーンを設置する",
+        "道路の車線数を増やす"
+      ]
+    ],
+    "baseline": {
+      "requested": 2340,
+      "unreachable": 0,
+      "bus": 7.0085470085470085,
+      "expectedBus": 6.811989100817435,
+      "congestion": 7.093760848297409,
+      "co2": 438.62722332034923,
+      "travel": 2.0947767145135567,
+      "wait": 1.5187560099394206
+    }
+  },
+  "physicalBus": {
+    "passed": 87,
+    "total": 87,
+    "scope": "one representative trip per route, isolated; not legal access audit",
+    "terminalDelayMin": -383.5,
+    "terminalDelayMax": 40
+  },
+  "nationalPhysical": [
+    {
+      "ref": "227",
+      "meters": 7052.1,
+      "seconds": 632.5,
+      "edges": 157,
+      "visited": 157,
+      "completed": 1,
+      "invalid": 0,
+      "red": 0,
+      "overlap": 0,
+      "pass": true
+    },
+    {
+      "ref": "278",
+      "meters": 11270.6,
+      "seconds": 1185,
+      "edges": 350,
+      "visited": 350,
+      "completed": 1,
+      "invalid": 0,
+      "red": 0,
+      "overlap": 0,
+      "pass": true
+    },
+    {
+      "ref": "278-motorway-923036418",
+      "meters": 9870.5,
+      "seconds": 583.5,
+      "edges": 149,
+      "visited": 149,
+      "completed": 1,
+      "invalid": 0,
+      "red": 0,
+      "overlap": 0,
+      "pass": true
+    },
+    {
+      "ref": "278-motorway-923036419",
+      "meters": 9868.6,
+      "seconds": 572,
+      "edges": 152,
+      "visited": 152,
+      "completed": 1,
+      "invalid": 0,
+      "red": 0,
+      "overlap": 0,
+      "pass": true
+    }
+  ],
+  "browser": {
+    "passed": true,
+    "checks": 56,
+    "totalRecordedChecks": 56,
+    "error": null,
+    "scope": "Chromium about:blank with exact bundled HTML/scripts and simulated localStorage; actual 300s traffic runs; 20-minute clock accelerated; synthetic survey answers. Direct file navigation blocked by environment."
+  },
+  "mapBrowser": {
+    "passed": true,
+    "checks": 10,
+    "totalRecordedChecks": 10,
+    "error": null,
+    "scope": "Chromium in-memory offline drawing test with mock localStorage; not Windows or real experiment"
+  },
+  "directBrowser": {
+    "passed": false,
+    "checks": 0,
+    "totalRecordedChecks": 0,
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/v098network/index.html\nCall log:\n  - navigating to \"file:///mnt/data/v098network/index.html\", waiting until \"domcontentloaded\"\n",
+    "scope": "Linux Chromium file://, real browser localStorage and reload; synthetic participant only; not Windows"
+  },
+  "numberedClient": {
+    "passed": true,
+    "checks": 23,
+    "scope": "Node VM, actual embedded client JS with mocked DOM/localStorage/downloads"
+  },
+  "jsSyntax": {
+    "passed": 38,
+    "total": 38
+  },
+  "limitations": [
+    "Legacy geometry not present in supplied snapshot retained unless exact endpoint replacement verified.",
+    "OSM grade tags and coordinate crossings checked for matched edges; legacy grade identity unverified.",
+    "Lane count capped at 3; even split assumption for two-way roads; no odd total split; no conditional tag inference.",
+    "Bus=no conflicts retained for timetable continuity pending route source confirmation; not a claim of legal bus travel.",
+    "No inference from incomplete U-turn relation.",
+    "Mission achievable for 2 of 27 policy combinations; unchanged target; pilot required.",
+    "Bus timetable not exactly reproduced.",
+    "Windows and actual 20-minute participant test not performed.",
+    "OSM data are not ground truth; no real traffic calibration beyond mode share.",
+    "Legacy coordinates may include roads outside the source coverage."
+  ]
+}

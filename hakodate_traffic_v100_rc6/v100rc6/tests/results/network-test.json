@@ -1,0 +1,46 @@
+{
+  "removed": true,
+  "replacementValid": true,
+  "replacementDirections": 8,
+  "busMapValid": true,
+  "busLinkCount": 10184,
+  "identityConflict": 0,
+  "attrMismatch": 0,
+  "attributes": {
+    "matched": 97734,
+    "laneTagged": 12155,
+    "speedTagged": 14221,
+    "laneChanged": 2700,
+    "speedChanged": 4295,
+    "laneCapped": 2,
+    "evenSplit": 8928,
+    "bridge": 747,
+    "tunnel": 73,
+    "layer": 792
+  },
+  "busTagConflictRoutes": [
+    "3"
+  ],
+  "busTagConflictEvents": 88,
+  "network": {
+    "nodes": 48512,
+    "edges": 106169,
+    "invalid": 0,
+    "adjMismatch": 0,
+    "duplicate": 0,
+    "deadEnds": 22,
+    "components": 145,
+    "largestComponent": 47593,
+    "signalsRegistered": 951,
+    "signalsMatched": 951,
+    "signalsMissing": 0,
+    "midblock": 223
+  },
+  "directed": {
+    "strongComponents": 445,
+    "largestStrongComponent": 47315,
+    "outsideLargest": 1197,
+    "singletonComponents": 312
+  },
+  "pass": true
+}

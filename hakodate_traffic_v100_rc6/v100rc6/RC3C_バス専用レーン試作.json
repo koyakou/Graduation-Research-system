@@ -1,0 +1,392 @@
+{
+  "scope": "research-only; lane 0 converted from general to bus-only on at most 20 baseline congested directed segments with >=2 existing lanes and active scheduled bus paths; no new lane, no 10% travel-time assumption in physical-only condition; lane changes disabled on reserved edges; not a construction proposal",
+  "rows": [
+    {
+      "label": "baseline",
+      "policy": {
+        "freq": 1,
+        "fare": 1,
+        "busTime": 1,
+        "capacity": 1,
+        "rightLane": 1,
+        "busDetour": 1
+      },
+      "targets": 0,
+      "odHash": 4177844820,
+      "requested": 2340,
+      "bus": 7.0085470085470085,
+      "congestion": 7.093760848297409,
+      "co2": 438.62722332034923,
+      "boarded": 23,
+      "actualWait": 1.5187560099394206,
+      "scheduledWait": 26.17685322994436,
+      "stopWaiting": 132,
+      "observedWait": 1.9915424620522317,
+      "busSteps": 0,
+      "carSteps": 0,
+      "violations": 0,
+      "checks": {
+        "noReservedLaneViolation": true,
+        "entryBalance": true,
+        "passengerBalance": true,
+        "noOverlap": true,
+        "noRedTransfer": true,
+        "odSame": true,
+        "unreachable": true
+      },
+      "pass": true
+    },
+    {
+      "label": "current time approximation",
+      "policy": {
+        "freq": 1,
+        "fare": 1,
+        "busTime": 0.9,
+        "capacity": 1,
+        "rightLane": 1,
+        "busDetour": 1
+      },
+      "targets": 0,
+      "odHash": 4177844820,
+      "requested": 2340,
+      "bus": 7.735042735042735,
+      "congestion": 7.015001271294177,
+      "co2": 436.1734189295187,
+      "boarded": 24,
+      "actualWait": 1.5794328428586115,
+      "scheduledWait": 26.17685322994436,
+      "stopWaiting": 148,
+      "observedWait": 2.003860939640093,
+      "busSteps": 0,
+      "carSteps": 0,
+      "violations": 0,
+      "checks": {
+        "noReservedLaneViolation": true,
+        "entryBalance": true,
+        "passengerBalance": true,
+        "noOverlap": true,
+        "noRedTransfer": true,
+        "odSame": true,
+        "unreachable": true
+      },
+      "pass": true
+    },
+    {
+      "label": "physical-only prototype",
+      "policy": {
+        "freq": 1,
+        "fare": 1,
+        "busTime": 1,
+        "capacity": 1,
+        "rightLane": 1,
+        "busDetour": 1
+      },
+      "targets": 20,
+      "odHash": 4177844820,
+      "requested": 2340,
+      "bus": 7.0085470085470085,
+      "congestion": 7.096649243095656,
+      "co2": 438.76093678384035,
+      "boarded": 23,
+      "actualWait": 1.5281762997944932,
+      "scheduledWait": 26.17685322994436,
+      "stopWaiting": 132,
+      "observedWait": 1.9929403115145976,
+      "busSteps": 1780,
+      "carSteps": 6555,
+      "violations": 0,
+      "checks": {
+        "noReservedLaneViolation": true,
+        "entryBalance": true,
+        "passengerBalance": true,
+        "noOverlap": true,
+        "noRedTransfer": true,
+        "odSame": true,
+        "unreachable": true
+      },
+      "pass": true
+    }
+  ],
+  "targetEdges": [
+    {
+      "edge": 7801,
+      "name": "函館上磯線",
+      "meters": 17.658206502269934,
+      "lanes": 2,
+      "from": [
+        140.753605,
+        41.8151461
+      ],
+      "to": [
+        140.753799,
+        41.8150808
+      ]
+    },
+    {
+      "edge": 63452,
+      "name": "五稜郭公園線",
+      "meters": 23.95352521199605,
+      "lanes": 2,
+      "from": [
+        140.7518741,
+        41.7922377
+      ],
+      "to": [
+        140.7518425,
+        41.7924522
+      ]
+    },
+    {
+      "edge": 60937,
+      "name": "函館上磯線",
+      "meters": 24.190909275865305,
+      "lanes": 2,
+      "from": [
+        140.790672,
+        41.7814031
+      ],
+      "to": [
+        140.7907794,
+        41.7812005
+      ]
+    },
+    {
+      "edge": 35933,
+      "name": "赤川函館線",
+      "meters": 33.6932572030526,
+      "lanes": 2,
+      "from": [
+        140.7534223,
+        41.8135207
+      ],
+      "to": [
+        140.7534915,
+        41.8138198
+      ]
+    },
+    {
+      "edge": 35938,
+      "name": "赤川函館線",
+      "meters": 9.672056977450433,
+      "lanes": 2,
+      "from": [
+        140.7537829,
+        41.8149945
+      ],
+      "to": [
+        140.753799,
+        41.8150808
+      ]
+    },
+    {
+      "edge": 7785,
+      "name": "函館上磯線",
+      "meters": 104.46971157670029,
+      "lanes": 2,
+      "from": [
+        140.7455253,
+        41.818596
+      ],
+      "to": [
+        140.7466071,
+        41.8181149
+      ]
+    },
+    {
+      "edge": 36868,
+      "name": "赤川函館線",
+      "meters": 21.247155864916174,
+      "lanes": 2,
+      "from": [
+        140.7503288,
+        41.8002538
+      ],
+      "to": [
+        140.7502184,
+        41.8000811
+      ]
+    },
+    {
+      "edge": 77615,
+      "name": "",
+      "meters": 24.96175595302607,
+      "lanes": 3,
+      "from": [
+        140.7518058,
+        41.7926754
+      ],
+      "to": [
+        140.7518425,
+        41.7924522
+      ]
+    },
+    {
+      "edge": 33895,
+      "name": "函館上磯線",
+      "meters": 14.119985840747065,
+      "lanes": 2,
+      "from": [
+        140.7849023,
+        41.791577
+      ],
+      "to": [
+        140.7848209,
+        41.7916887
+      ]
+    },
+    {
+      "edge": 68641,
+      "name": "五稜郭公園線",
+      "meters": 22.082543429989588,
+      "lanes": 2,
+      "from": [
+        140.7321518,
+        41.7894319
+      ],
+      "to": [
+        140.7318898,
+        41.7894665
+      ]
+    },
+    {
+      "edge": 77637,
+      "name": "",
+      "meters": 15.695893718034878,
+      "lanes": 3,
+      "from": [
+        140.7513276,
+        41.7965382
+      ],
+      "to": [
+        140.7513501,
+        41.7963978
+      ]
+    },
+    {
+      "edge": 35915,
+      "name": "赤川函館線",
+      "meters": 19.884677523002196,
+      "lanes": 2,
+      "from": [
+        140.7526057,
+        41.8090385
+      ],
+      "to": [
+        140.7526531,
+        41.8092141
+      ]
+    },
+    {
+      "edge": 40412,
+      "name": "赤川函館線",
+      "meters": 10.061108090223545,
+      "lanes": 2,
+      "from": [
+        140.7587585,
+        41.8219759
+      ],
+      "to": [
+        140.7588285,
+        41.8220499
+      ]
+    },
+    {
+      "edge": 33858,
+      "name": "函館上磯線",
+      "meters": 12.366235664388082,
+      "lanes": 2,
+      "from": [
+        140.7907927,
+        41.7811046
+      ],
+      "to": [
+        140.7907022,
+        41.7811931
+      ]
+    },
+    {
+      "edge": 550,
+      "name": "函館上磯線",
+      "meters": 23.912549979181655,
+      "lanes": 2,
+      "from": [
+        140.7541407,
+        41.8148634
+      ],
+      "to": [
+        140.7538816,
+        41.8149576
+      ]
+    },
+    {
+      "edge": 33877,
+      "name": "函館上磯線",
+      "meters": 10.178426296031912,
+      "lanes": 2,
+      "from": [
+        140.7875998,
+        41.7872564
+      ],
+      "to": [
+        140.7875591,
+        41.7873429
+      ]
+    },
+    {
+      "edge": 36806,
+      "name": "赤川函館線",
+      "meters": 9.818068295631074,
+      "lanes": 2,
+      "from": [
+        140.7538989,
+        41.8150451
+      ],
+      "to": [
+        140.7538816,
+        41.8149576
+      ]
+    },
+    {
+      "edge": 68717,
+      "name": "五稜郭公園線",
+      "meters": 11.67095617767707,
+      "lanes": 2,
+      "from": [
+        140.7516573,
+        41.7892458
+      ],
+      "to": [
+        140.7515248,
+        41.789281
+      ]
+    },
+    {
+      "edge": 55000,
+      "name": "放射4-1号線",
+      "meters": 4.105438758394238,
+      "lanes": 2,
+      "from": [
+        140.7703648,
+        41.7870023
+      ],
+      "to": [
+        140.7703866,
+        41.7870355
+      ]
+    },
+    {
+      "edge": 33781,
+      "name": "函館上磯線",
+      "meters": 19.857280966975573,
+      "lanes": 2,
+      "from": [
+        140.7771017,
+        41.8002994
+      ],
+      "to": [
+        140.7772706,
+        41.8001727
+      ]
+    }
+  ]
+}

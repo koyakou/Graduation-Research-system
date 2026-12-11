@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "retained": true,
+    "unique": true,
+    "specialRoutesUnchanged": true,
+    "addedCount": true,
+    "validTimes": true
+  },
+  "base": 493,
+  "policy": 602,
+  "extra": 109,
+  "extraDuringWindow": 1,
+  "pass": true
+}

@@ -1,0 +1,58 @@
+{
+  "release": "1.0.0-rc5",
+  "runtime": "1.0.0-rc4+0.7.0-final",
+  "base": "1.0.0-rc4",
+  "indexByteIdentical": true,
+  "changes": [
+    "offline encrypted backup and restore page",
+    "CSV formula-like string prefix",
+    "admin stale import guard",
+    "ethics comparison and pilot checklist"
+  ],
+  "tests": {
+    "client": {
+      "passed": true,
+      "checks": 53
+    },
+    "admin": {
+      "passed": true,
+      "checks": 29
+    },
+    "backupCrypto": {
+      "passed": true,
+      "checks": 22
+    },
+    "backupUI": {
+      "passed": true,
+      "checks": 7
+    },
+    "backupBrowserRoundtrip": {
+      "checks": {},
+      "errors": [],
+      "scope": "Chromium secure loopback URL fulfilled from local HTML by test harness; no network server; actual browser WebCrypto and download/upload; not Windows file://",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://localhost/backup-test\nCall log:\n  - navigating to \"http://localhost/backup-test\", waiting until \"load\"\n",
+      "passed": false
+    },
+    "csv": {
+      "passed": true,
+      "checks": 20
+    },
+    "syntax": {
+      "passed": true,
+      "scripts": 42
+    },
+    "fullBrowser": {
+      "passed": false,
+      "partialChecks": 46,
+      "reason": "time limit; reached first trial selection"
+    }
+  },
+  "limitations": [
+    "Windows file:// and real browser crypto roundtrip unverified; localhost navigation blocked by administrator",
+    "real 20 minutes and human pilot unverified",
+    "plain JSON/localStorage/CSV remain unencrypted",
+    "Excel application untested",
+    "ethics draft not approval; knowledge test and differences require supervisor confirmation",
+    "traffic model unchanged; prior validation limits remain"
+  ]
+}

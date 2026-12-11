@@ -1,0 +1,7 @@
+{
+  "checks": {},
+  "errors": [],
+  "scope": "Chromium secure loopback URL fulfilled from local HTML by test harness; no network server; actual browser WebCrypto and download/upload; not Windows file://",
+  "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://localhost/backup-test\nCall log:\n  - navigating to \"http://localhost/backup-test\", waiting until \"load\"\n",
+  "passed": false
+}

@@ -1,0 +1,153 @@
+{
+  "version": "1.0.0-rc3",
+  "status": "pilot / release candidate",
+  "changes": [
+    "fixed desktop game workspace; 6 cards in 2 columns; result comparison and details tabs; persistent action footer; settings dialog",
+    "manual tab changes logged as ui_tab",
+    "version-specific storage and record validation"
+  ],
+  "modelScriptsUnchanged": 35,
+  "totalGameScripts": 38,
+  "syntaxChecks": 41,
+  "model": {
+    "version": "1.0.0-rc3",
+    "modelCases": 23,
+    "allModelChecksPassed": true,
+    "repeatedBaselineMatches": true,
+    "caseFiles": [
+      "tests/results/rc3-4-1-1.json",
+      "tests/results/rc3-5-0.8-1.json",
+      "tests/results/rc3-5-1-0.8.json",
+      "tests/results/rc3-5-1-1.2.json",
+      "tests/results/rc3-5-1.2-1.json",
+      "tests/results/runs-3.json"
+    ],
+    "referenceRoads": 23,
+    "referenceRoadsWithSpeedComparison": 16,
+    "referenceRoadsWithinRange": 6,
+    "confirmedObservationLocations": 0,
+    "priorPolicyCombinations": 27,
+    "priorMissionSuccess4Percent": 12,
+    "limitations": [
+      "道路名単位の参考比較のみ。実測地点・方向・時間窓の確定照合なし。区間中点通過数は道路全体の合計で、観測地点の時間交通量と直接比較不可。",
+      "増便で乗車者平均待ち時間は基準と同じ。5分の観測と乗車者限定指標の制約。",
+      "CO2は内部算定式の集計整合性のみ確認。原典・実測との照合未完了。",
+      "全27施策の結果は前版の計算結果を再利用。RC3で全件再走行は未実施。",
+      "実機起動・実時間20分・人による予備実験未実施。",
+      "感度分析は検証用の仮定変更、補正項固定。配布モデルは変更なし。"
+    ]
+  },
+  "checks": {
+    "TEST_REPORT.json": {
+      "count": 66,
+      "passed": true
+    },
+    "LAYOUT_TEST_REPORT.json": {
+      "count": 40,
+      "passed": true
+    },
+    "CLIENT_TEST_REPORT.json": {
+      "count": 53,
+      "passed": true
+    },
+    "ADMIN_MULTI_REPORT.json": {
+      "count": 28,
+      "passed": true
+    },
+    "PREFLIGHT_TEST_REPORT.json": {
+      "count": 11,
+      "passed": true
+    },
+    "STORAGE_FAILURE_BROWSER_REPORT.json": {
+      "count": 8,
+      "passed": true
+    }
+  },
+  "layout": {
+    "choose": {
+      "1920x1080": {
+        "bodyScroll": 0,
+        "pageScroll": 0,
+        "footerBottom": 1009,
+        "mapHeight": 722,
+        "allCards": true,
+        "cardCount": 6,
+        "comparisonVisible": false
+      },
+      "1366x768": {
+        "bodyScroll": 0,
+        "pageScroll": 0,
+        "footerBottom": 697,
+        "mapHeight": 410,
+        "allCards": true,
+        "cardCount": 6,
+        "comparisonVisible": false
+      },
+      "1280x720": {
+        "bodyScroll": 0,
+        "pageScroll": 0,
+        "footerBottom": 651,
+        "mapHeight": 364,
+        "allCards": true,
+        "cardCount": 6,
+        "comparisonVisible": false
+      },
+      "1024x600": {
+        "bodyScroll": 126,
+        "pageScroll": 0,
+        "footerBottom": 531,
+        "mapHeight": 249,
+        "allCards": false,
+        "cardCount": 6,
+        "comparisonVisible": false
+      }
+    },
+    "result": {
+      "1920x1080": {
+        "bodyScroll": 0,
+        "pageScroll": 0,
+        "footerBottom": 1009,
+        "mapHeight": 722,
+        "allCards": true,
+        "cardCount": 0,
+        "comparisonVisible": true
+      },
+      "1366x768": {
+        "bodyScroll": 0,
+        "pageScroll": 0,
+        "footerBottom": 697,
+        "mapHeight": 410,
+        "allCards": true,
+        "cardCount": 0,
+        "comparisonVisible": true
+      },
+      "1280x720": {
+        "bodyScroll": 0,
+        "pageScroll": 0,
+        "footerBottom": 651,
+        "mapHeight": 364,
+        "allCards": true,
+        "cardCount": 0,
+        "comparisonVisible": true
+      },
+      "1024x600": {
+        "bodyScroll": 131,
+        "pageScroll": 0,
+        "footerBottom": 531,
+        "mapHeight": 249,
+        "allCards": true,
+        "cardCount": 0,
+        "comparisonVisible": true
+      }
+    }
+  },
+  "testScope": "Full 66-check browser flow ran before final manual tab logging addition; final layout 40-check flow includes tab logging. All use Chromium about:blank with exact bundled scripts and simulated localStorage; actual traffic calculations; accelerated experiment clock for full flow. No Windows/file:// validation. Prior release reports retained as historical evidence.",
+  "limits": [
+    "RC2 and older records incompatible",
+    "No new road/traffic model changes",
+    "Real observation location calibration, actual bus waiting time benefit, CO2 primary source verification outstanding",
+    "Windows direct launch and real 20-minute pilot not verified",
+    "1024x600 and long details/survey require scroll",
+    "No JSON encryption; existing road constraints unchanged"
+  ]
+}

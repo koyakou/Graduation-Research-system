@@ -1,0 +1,81 @@
+{
+  "network": {
+    "nodes": 48512,
+    "edges": 106169,
+    "invalid": 0,
+    "adjMismatch": 0,
+    "duplicate": 0,
+    "deadEnds": 22,
+    "components": 145,
+    "largestComponent": 47593,
+    "signalsRegistered": 951,
+    "signalsMatched": 951,
+    "signalsMissing": 0,
+    "midblock": 223
+  },
+  "directed": {
+    "strongComponents": 445,
+    "largestStrongComponent": 47315,
+    "outsideLargest": 1197,
+    "singletonComponents": 312
+  },
+  "rules": [
+    {
+      "id": 11935203,
+      "kind": "only_left_turn",
+      "pairs": 2,
+      "forbidden": 1,
+      "wrong": 0,
+      "routeTests": 2,
+      "routeMissing": 0
+    },
+    {
+      "id": 20636206,
+      "kind": "only_straight_on",
+      "pairs": 3,
+      "forbidden": 2,
+      "wrong": 0,
+      "routeTests": 3,
+      "routeMissing": 0
+    },
+    {
+      "id": 13970955,
+      "kind": "only_straight_on",
+      "pairs": 2,
+      "forbidden": 1,
+      "wrong": 0,
+      "routeTests": 2,
+      "routeMissing": 0
+    },
+    {
+      "id": 13970956,
+      "kind": "only_straight_on",
+      "pairs": 2,
+      "forbidden": 1,
+      "wrong": 0,
+      "routeTests": 2,
+      "routeMissing": 0
+    },
+    {
+      "id": 6244193,
+      "kind": "no_right_turn",
+      "pairs": 3,
+      "forbidden": 1,
+      "wrong": 0,
+      "routeTests": 3,
+      "routeMissing": 0
+    },
+    {
+      "id": 6280327,
+      "kind": "no_right_turn",
+      "pairs": 3,
+      "forbidden": 1,
+      "wrong": 0,
+      "routeTests": 3,
+      "routeMissing": 0
+    }
+  ],
+  "events": 3675,
+  "routes": 87,
+  "invalid": []
+}

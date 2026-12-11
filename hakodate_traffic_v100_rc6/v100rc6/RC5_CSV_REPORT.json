@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checks": [
+    "=1+1",
+    "+1+1",
+    "-1+1",
+    "@SUM(1,1)",
+    "＝1+1",
+    "＋1",
+    "－1",
+    "＠SUM(1)",
+    "  =1",
+    "\tplain",
+    "\nplain",
+    "\rplain",
+    "​=1",
+    "﻿=1",
+    "-2",
+    "0",
+    "null",
+    "普通の回答",
+    "a,\"b\"",
+    "日本語\n改行"
+  ],
+  "scope": "actual cell serializer; no Excel application test"
+}

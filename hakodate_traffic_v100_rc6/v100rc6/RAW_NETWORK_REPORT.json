@@ -1,0 +1,50 @@
+{
+  "release": "0.9.8-raw-candidate",
+  "source": "export (1).json",
+  "sourceTimestamp": "2026-12-10T01:52:00Z",
+  "scope": "additive candidate, existing simulation extent only; old graph retained",
+  "bounds": [
+    140.6417509,
+    41.7453665,
+    140.8589631,
+    41.9228787
+  ],
+  "oldDirectedCoordinatePairs": 87779,
+  "rawSegmentsInScope": 52346,
+  "addedDisplaySegments": 10047,
+  "addedDirectedEdges": 18433,
+  "newEdgesByKind": {
+    "tertiary": 1486,
+    "service": 7554,
+    "unclassified": 2758,
+    "secondary": 297,
+    "trunk": 251,
+    "residential": 6026,
+    "primary": 32,
+    "motorway": 11,
+    "motorway_link": 18
+  },
+  "skipped": {
+    "under_1m": 53,
+    "restricted_or_conditional": 828,
+    "ambiguous_coordinate": 4
+  },
+  "existingDirectionDisagreementsNotChanged": 52,
+  "legacySegmentsAbsentFromRaw": 4521,
+  "newRawSignals": 94,
+  "targetWayAddedSegments": {
+    "923036418": 2,
+    "923036419": 3,
+    "923036420": 2,
+    "923036421": 2
+  },
+  "restrictionsNotImplemented": 7,
+  "notes": [
+    "Existing legacy roads and bus mappings retained; outdated/overlapping geometry may remain.",
+    "New edges join only exact coordinates with unique source node ID; no nearest-neighbor connection.",
+    "Raw tags applied only to added edges; lane cap 3; existing model defaults otherwise.",
+    "No turn-restriction routing or full access/conditional model.",
+    "No recalibration or full regression yet."
+  ],
+  "documentStatus": "previous version audit, not current result"
+}

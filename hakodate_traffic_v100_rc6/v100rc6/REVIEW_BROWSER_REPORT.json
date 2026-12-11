@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "graph": true,
+    "all_graph_edges_drawn": true,
+    "warning": true,
+    "title": true,
+    "national_labels": true,
+    "display_no_exact_duplicates": true,
+    "west_rendered": true,
+    "northeast_rendered": true,
+    "no_page_errors": true,
+    "no_external_requests": true
+  },
+  "errors": [],
+  "requests": [],
+  "scope": "Chromium in-memory offline drawing test with mock localStorage; not Windows or real experiment",
+  "counts": {
+    "nodes": 48512,
+    "edges": 106169,
+    "added": 18485,
+    "missing": 0
+  },
+  "passed": true
+}

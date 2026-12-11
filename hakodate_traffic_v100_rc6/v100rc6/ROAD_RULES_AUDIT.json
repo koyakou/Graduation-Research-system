@@ -1,0 +1,212 @@
+{
+  "version": "0.9.8-rules",
+  "sourceTimestamp": "2026-12-10T01:52:00Z",
+  "directionAdded": 52,
+  "directionSkipped": [],
+  "graphExpectedEdges": 106187,
+  "legacyCount": 4520,
+  "legacyCategories": {
+    "unmatched_over_20m": 4146,
+    "near_5m": 342,
+    "near_20m": 32
+  },
+  "legacyBusProtected": 139,
+  "legacyRemoved": 0,
+  "restrictions": [
+    {
+      "id": 11935203,
+      "kind": "only_left_turn",
+      "incoming": [
+        [
+          [
+            140.716883,
+            41.7669566
+          ],
+          [
+            140.7168283,
+            41.7670162
+          ]
+        ]
+      ],
+      "outgoing": [
+        [
+          [
+            140.7168283,
+            41.7670162
+          ],
+          [
+            140.7163824,
+            41.7667926
+          ]
+        ]
+      ],
+      "implemented": true,
+      "reason": null
+    },
+    {
+      "id": 20636206,
+      "kind": "only_straight_on",
+      "incoming": [
+        [
+          [
+            140.7119506,
+            41.8168658
+          ],
+          [
+            140.7119607,
+            41.8168732
+          ]
+        ]
+      ],
+      "outgoing": [
+        [
+          [
+            140.7119607,
+            41.8168732
+          ],
+          [
+            140.7121669,
+            41.8170251
+          ]
+        ]
+      ],
+      "implemented": true,
+      "reason": null
+    },
+    {
+      "id": 13970955,
+      "kind": "only_straight_on",
+      "incoming": [
+        [
+          [
+            140.7061633,
+            41.838956
+          ],
+          [
+            140.7080728,
+            41.8391652
+          ]
+        ]
+      ],
+      "outgoing": [
+        [
+          [
+            140.7080728,
+            41.8391652
+          ],
+          [
+            140.7119647,
+            41.8396527
+          ]
+        ]
+      ],
+      "implemented": true,
+      "reason": null
+    },
+    {
+      "id": 13970956,
+      "kind": "only_straight_on",
+      "incoming": [
+        [
+          [
+            140.7119958,
+            41.8395547
+          ],
+          [
+            140.7080728,
+            41.8391652
+          ]
+        ]
+      ],
+      "outgoing": [
+        [
+          [
+            140.7080728,
+            41.8391652
+          ],
+          [
+            140.7061633,
+            41.838956
+          ]
+        ]
+      ],
+      "implemented": true,
+      "reason": null
+    },
+    {
+      "id": 6084040,
+      "kind": "no_u_turn",
+      "incoming": [],
+      "outgoing": [],
+      "implemented": false,
+      "reason": "missing from/to or graph mapping"
+    },
+    {
+      "id": 6244193,
+      "kind": "no_right_turn",
+      "incoming": [
+        [
+          [
+            140.7949753,
+            41.7806135
+          ],
+          [
+            140.7949751,
+            41.7806752
+          ]
+        ]
+      ],
+      "outgoing": [
+        [
+          [
+            140.7949751,
+            41.7806752
+          ],
+          [
+            140.7973702,
+            41.7805424
+          ]
+        ]
+      ],
+      "implemented": true,
+      "reason": null
+    },
+    {
+      "id": 6280327,
+      "kind": "no_right_turn",
+      "incoming": [
+        [
+          [
+            140.732532,
+            41.8225913
+          ],
+          [
+            140.7324864,
+            41.8227987
+          ]
+        ]
+      ],
+      "outgoing": [
+        [
+          [
+            140.7324864,
+            41.8227987
+          ],
+          [
+            140.7325973,
+            41.8227187
+          ]
+        ]
+      ],
+      "implemented": true,
+      "reason": null
+    }
+  ],
+  "limitations": [
+    "Legacy geometry proximity audit only; no deletion or proximity connection.",
+    "Coordinate-based graph inherited; exact coordinate identity ambiguity is not resolved globally.",
+    "No restriction inferred from incomplete OSM relation.",
+    "Existing speed and lane attributes retained except newly added directions.",
+    "Detour candidate rejected if prohibited; alternate legal detour not exhaustively searched."
+  ]
+}

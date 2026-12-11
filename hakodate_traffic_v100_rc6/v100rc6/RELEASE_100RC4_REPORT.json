@@ -1,0 +1,178 @@
+{
+  "version": "1.0.0-rc4",
+  "base": "1.0.0-rc3c-validation (runtime rc3b)",
+  "changes": [
+    "neutral tutorial and metric glossary",
+    "selected-trial verdict and signed changes",
+    "responsive canvas redraw and pointer cancellation",
+    "time-sliced stepping and redraw throttle (same simulation step order)",
+    "versioned storage and admin compatibility"
+  ],
+  "modelScriptsUnchanged": true,
+  "identicalGameScripts": 35,
+  "totalGameScripts": 38,
+  "changedScripts": [
+    "experiment-client.js",
+    "game-ui.js",
+    "map-ui.js"
+  ],
+  "rulesAndSurveyUnchanged": true,
+  "syntaxChecks": 41,
+  "browser": {
+    "passed": true,
+    "checks": 85,
+    "layout": {
+      "choose": {
+        "1920x1080": {
+          "bodyScroll": 0,
+          "pageScroll": 0,
+          "footerBottom": 1009,
+          "mapHeight": 716,
+          "mapWidth": 1034,
+          "asideWidth": 829,
+          "bodyHorizontalScroll": 0,
+          "allCards": true,
+          "cardCount": 6,
+          "comparisonVisible": false
+        },
+        "1366x768": {
+          "bodyScroll": 0,
+          "pageScroll": 0,
+          "footerBottom": 697,
+          "mapHeight": 404,
+          "mapWidth": 673,
+          "asideWidth": 636,
+          "bodyHorizontalScroll": 0,
+          "allCards": true,
+          "cardCount": 6,
+          "comparisonVisible": false
+        },
+        "1280x720": {
+          "bodyScroll": 0,
+          "pageScroll": 0,
+          "footerBottom": 651,
+          "mapHeight": 358,
+          "mapWidth": 594,
+          "asideWidth": 629,
+          "bodyHorizontalScroll": 0,
+          "allCards": true,
+          "cardCount": 6,
+          "comparisonVisible": false
+        },
+        "1024x600": {
+          "bodyScroll": 94,
+          "pageScroll": 0,
+          "footerBottom": 531,
+          "mapHeight": 196,
+          "mapWidth": 396,
+          "asideWidth": 571,
+          "bodyHorizontalScroll": 0,
+          "allCards": false,
+          "cardCount": 6,
+          "comparisonVisible": false
+        }
+      },
+      "result": {
+        "1920x1080": {
+          "bodyScroll": 0,
+          "pageScroll": 0,
+          "footerBottom": 1009,
+          "mapHeight": 716,
+          "mapWidth": 1034,
+          "asideWidth": 829,
+          "bodyHorizontalScroll": 0,
+          "allCards": true,
+          "cardCount": 0,
+          "comparisonVisible": true
+        },
+        "1366x768": {
+          "bodyScroll": 0,
+          "pageScroll": 0,
+          "footerBottom": 697,
+          "mapHeight": 404,
+          "mapWidth": 673,
+          "asideWidth": 636,
+          "bodyHorizontalScroll": 0,
+          "allCards": true,
+          "cardCount": 0,
+          "comparisonVisible": true
+        },
+        "1280x720": {
+          "bodyScroll": 0,
+          "pageScroll": 0,
+          "footerBottom": 651,
+          "mapHeight": 358,
+          "mapWidth": 594,
+          "asideWidth": 629,
+          "bodyHorizontalScroll": 0,
+          "allCards": true,
+          "cardCount": 0,
+          "comparisonVisible": true
+        },
+        "1024x600": {
+          "bodyScroll": 115,
+          "pageScroll": 0,
+          "footerBottom": 531,
+          "mapHeight": 196,
+          "mapWidth": 396,
+          "asideWidth": 571,
+          "bodyHorizontalScroll": 0,
+          "allCards": true,
+          "cardCount": 0,
+          "comparisonVisible": true
+        }
+      }
+    },
+    "actualDrawCount": 194,
+    "runTimesMs": [
+      9061,
+      3744,
+      5101,
+      4616
+    ],
+    "heapUsedBytesAfterRuns": 330743164,
+    "externalRequests": 0,
+    "pageErrors": 0,
+    "scope": "Chromium about:blank with exact bundled HTML/scripts and simulated localStorage; actual 300s traffic runs with actual map redraw enabled; 20-minute clock accelerated; synthetic survey answers. Direct file navigation blocked by environment.",
+    "firstAttempt1280ResultScrollPx": 15,
+    "firstAttemptResolved": true,
+    "trial1MatchesRC3C": {
+      "bus": true,
+      "congestion": true,
+      "co2": true
+    }
+  },
+  "client": {
+    "passed": true,
+    "checks": 53,
+    "scope": "Node VM mocked storage"
+  },
+  "admin": {
+    "passed": true,
+    "checks": 28,
+    "scope": "12 synthetic records"
+  },
+  "preflight": {
+    "passed": true,
+    "checks": 11,
+    "scope": "mock storage, actual browser download/upload"
+  },
+  "difficulty": {
+    "source": "RC3C prior simulation CSV, reanalysis only",
+    "combinations": 27,
+    "successful": 12,
+    "budget": 5,
+    "maxTrials": 3,
+    "playMinutes": 20,
+    "congestionRelativeReduction": 0.04
+  },
+  "limitations": [
+    "No direct file launch on Windows, real 20-minute pilot or actual participant tests",
+    "No measured long-term heap trend; single post-run heap snapshot, no performance speedup benchmark against prior release",
+    "All 27 combinations not rerun in RC4; one selected combination checked against previous metrics; four actual simulation runs in browser",
+    "No field traffic calibration, physical bus lane integration or actual boarded wait improvement",
+    "Unencrypted JSON; old road and bus restriction limitations unchanged",
+    "Old-version records incompatible; keep RC4 separate",
+    "Instructor confirmation and ethics approval required before main study"
+  ]
+}

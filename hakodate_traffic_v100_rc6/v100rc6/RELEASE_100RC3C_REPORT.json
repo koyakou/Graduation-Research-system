@@ -1,0 +1,61 @@
+{
+  "package": "1.0.0-rc3c-validation",
+  "runtimeVersion": "1.0.0-rc3b (unchanged)",
+  "runtimeFilesIdenticalToRC3B": {
+    "index.html": true,
+    "admin.html": true,
+    "実機チェック.html": true
+  },
+  "policyValidation": {
+    "distinctCombinations": 27,
+    "baseline": true,
+    "totalRunsIncludingRC3B": 44,
+    "baselineRuns": 12,
+    "allPassed": true,
+    "checksPerRun": 16,
+    "repeatMetricsIdentical": true,
+    "missionSuccess": 12,
+    "seed": 42,
+    "durationSeconds": 300,
+    "date": "2026-12-04",
+    "start": "08:00"
+  },
+  "busLanePrototype": {
+    "scope": "research only; not in participant game",
+    "targets": 20,
+    "allThreeConditionsPassed": true,
+    "choiceFeedbackImplemented": false
+  },
+  "census": {
+    "sections": 76,
+    "routeNameMatches": 76,
+    "endpointCandidates": 91,
+    "uniqueEndpointCandidates": 35,
+    "bothEndpointsCandidates": 29,
+    "bothUniqueCandidates": 9,
+    "candidateRows": 182,
+    "confirmedCounterLocations": 0,
+    "method": "exact normalized route names and shared OSM node IDs; same-name junctions excluded; no geographic or direction confirmation"
+  },
+  "layout": {
+    "checks": 42,
+    "passed": true,
+    "externalRequests": 0,
+    "scope": "Chromium about:blank with exact bundled HTML/scripts and simulated localStorage; actual 300s traffic runs with intermediate map redraw disabled; screenshots use original draw;  20-minute clock accelerated; synthetic survey answers. Direct file navigation blocked by environment."
+  },
+  "browserFull": {
+    "checksCompleted": 66,
+    "passed": true,
+    "status": "complete",
+    "error": null,
+    "scope": "Chromium about:blank with exact bundled HTML/scripts and simulated localStorage; actual 300s traffic runs with intermediate map redraw disabled; 20-minute clock accelerated; synthetic survey answers. Direct file navigation blocked by environment."
+  },
+  "limitations": [
+    "No field counter coordinate or direction confirmed; no observed volume/speed calibration",
+    "Physical bus lane not integrated into mode choice or participant game",
+    "No actual boarded wait improvement from frequency in 300s",
+    "No Windows direct launch, real 20-minute pilot, actual storage environment, ethics approval confirmation",
+    "JSON unencrypted; previous road limitations remain",
+    "Historical reports retained; only RC3C-named reports and LAYOUT_TEST_REPORT updated this turn"
+  ]
+}

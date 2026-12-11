@@ -1,0 +1,15 @@
+{
+  "scope": "about:blank UI smoke test, no policy changes; crypto unavailable in this context",
+  "checks": {
+    "empty_file_rejected": true,
+    "confirm_hidden": true,
+    "confirm_visible": true,
+    "mismatch_rejected": true,
+    "unavailable_crypto_fail_closed": true,
+    "password_cleared": true,
+    "no_page_errors": true
+  },
+  "errors": [],
+  "cryptoAvailable": false,
+  "passed": true
+}

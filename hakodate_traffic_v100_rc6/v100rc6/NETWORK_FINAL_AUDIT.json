@@ -1,0 +1,759 @@
+{
+  "version": "0.9.8-network",
+  "sourceTimestamp": "2026-12-10T01:52:00Z",
+  "beforeEdges": 106187,
+  "afterEdges": 106169,
+  "legacyCount": 4520,
+  "legacyReplaced": 4,
+  "legacyRetained": 4516,
+  "legacyBusProtected": 139,
+  "legacyEndpointCounts": {
+    "0": 4129,
+    "2": 46,
+    "1": 345
+  },
+  "removedDuplicateDirections": 8,
+  "removedCustomerDirections": 10,
+  "displayRemoved": 4,
+  "replacementPaths": [
+    {
+      "old": [
+        [
+          140.7825197,
+          41.7974108
+        ],
+        [
+          140.7826976,
+          41.797113
+        ]
+      ],
+      "paths": [
+        [
+          [
+            140.7825197,
+            41.7974108
+          ],
+          [
+            140.7826158,
+            41.79725
+          ],
+          [
+            140.7826976,
+            41.797113
+          ]
+        ],
+        [
+          [
+            140.7826976,
+            41.797113
+          ],
+          [
+            140.7826158,
+            41.79725
+          ],
+          [
+            140.7825197,
+            41.7974108
+          ]
+        ]
+      ]
+    },
+    {
+      "old": [
+        [
+          140.7826976,
+          41.797113
+        ],
+        [
+          140.7829269,
+          41.796732
+        ]
+      ],
+      "paths": [
+        [
+          [
+            140.7826976,
+            41.797113
+          ],
+          [
+            140.7827803,
+            41.7969755
+          ],
+          [
+            140.7829269,
+            41.796732
+          ]
+        ],
+        [
+          [
+            140.7829269,
+            41.796732
+          ],
+          [
+            140.7827803,
+            41.7969755
+          ],
+          [
+            140.7826976,
+            41.797113
+          ]
+        ]
+      ]
+    },
+    {
+      "old": [
+        [
+          140.783889,
+          41.7978035
+        ],
+        [
+          140.7840147,
+          41.7975355
+        ]
+      ],
+      "paths": [
+        [
+          [
+            140.783889,
+            41.7978035
+          ],
+          [
+            140.783963,
+            41.7976457
+          ],
+          [
+            140.7840147,
+            41.7975355
+          ]
+        ],
+        [
+          [
+            140.7840147,
+            41.7975355
+          ],
+          [
+            140.783963,
+            41.7976457
+          ],
+          [
+            140.783889,
+            41.7978035
+          ]
+        ]
+      ]
+    },
+    {
+      "old": [
+        [
+          140.7840591,
+          41.7973576
+        ],
+        [
+          140.7840941,
+          41.797191
+        ]
+      ],
+      "paths": [
+        [
+          [
+            140.7840591,
+            41.7973576
+          ],
+          [
+            140.7840754,
+            41.7972798
+          ],
+          [
+            140.7840941,
+            41.797191
+          ]
+        ],
+        [
+          [
+            140.7840941,
+            41.797191
+          ],
+          [
+            140.7840754,
+            41.7972798
+          ],
+          [
+            140.7840591,
+            41.7973576
+          ]
+        ]
+      ]
+    }
+  ],
+  "rawAttributeSegments": 51469,
+  "rawAttributeCounts": {
+    "edges": 97734,
+    "laneTagged": 12155,
+    "speedTagged": 14221,
+    "laneCapped": 2,
+    "evenSplit": 8928,
+    "bridge": 747,
+    "tunnel": 73,
+    "layer": 792
+  },
+  "gradeSeparatedGeometricCrossingsWithoutSharedEndpoint": 141,
+  "ambiguousCoordinateEdges": 0,
+  "accessAudit": [
+    {
+      "way": 244504635,
+      "from": [
+        140.7161198,
+        41.7643394
+      ],
+      "to": [
+        140.716119,
+        41.7643398
+      ],
+      "length_m": 0.07987690623153906,
+      "busProtected": true,
+      "decision": "retained_short_bus_link",
+      "tags": {
+        "highway": "tertiary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "開港通",
+        "name:en": "Kaiko st.",
+        "name:ja": "開港通",
+        "oneway": "yes",
+        "sidewalk:left": "separate",
+        "sidewalk:right": "no",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "way": 776692928,
+      "from": [
+        140.7169339,
+        41.7670653
+      ],
+      "to": [
+        140.7168283,
+        41.7670162
+      ],
+      "length_m": 10.321109873645774,
+      "busProtected": true,
+      "decision": "retained_pending_bus_route_review",
+      "tags": {
+        "bus": "no",
+        "cycleway:left": "no",
+        "hgv": "no",
+        "highway": "unclassified",
+        "lane_markings": "no",
+        "lit": "yes",
+        "oneway": "yes",
+        "oneway:conditional": "yes @ (03:00-07:00)",
+        "sidewalk:both": "yes",
+        "surface": "paving_stones",
+        "toll": "no",
+        "width": "7"
+      }
+    },
+    {
+      "way": 776692927,
+      "from": [
+        140.717089,
+        41.7671476
+      ],
+      "to": [
+        140.7169339,
+        41.7670653
+      ],
+      "length_m": 15.785295657240095,
+      "busProtected": true,
+      "decision": "retained_pending_bus_route_review",
+      "tags": {
+        "bridge": "yes",
+        "bus": "no",
+        "cycleway:left": "no",
+        "foot": "yes",
+        "hgv": "no",
+        "highway": "unclassified",
+        "lane_markings": "no",
+        "layer": "1",
+        "lit": "yes",
+        "oneway": "yes",
+        "oneway:conditional": "yes @ (03:00-07:00)",
+        "sidewalk": "no",
+        "surface": "paving_stones",
+        "toll": "no",
+        "width": "4"
+      }
+    },
+    {
+      "way": 776692927,
+      "from": [
+        140.7174697,
+        41.7673494
+      ],
+      "to": [
+        140.717089,
+        41.7671476
+      ],
+      "length_m": 38.73229871519134,
+      "busProtected": true,
+      "decision": "retained_pending_bus_route_review",
+      "tags": {
+        "bridge": "yes",
+        "bus": "no",
+        "cycleway:left": "no",
+        "foot": "yes",
+        "hgv": "no",
+        "highway": "unclassified",
+        "lane_markings": "no",
+        "layer": "1",
+        "lit": "yes",
+        "oneway": "yes",
+        "oneway:conditional": "yes @ (03:00-07:00)",
+        "sidewalk": "no",
+        "surface": "paving_stones",
+        "toll": "no",
+        "width": "4"
+      }
+    },
+    {
+      "way": 244671388,
+      "from": [
+        140.7174938,
+        41.7673734
+      ],
+      "to": [
+        140.7174697,
+        41.7673494
+      ],
+      "length_m": 3.3313805073220046,
+      "busProtected": true,
+      "decision": "retained_pending_bus_route_review",
+      "tags": {
+        "bus": "no",
+        "cycleway:left": "no",
+        "hgv": "no",
+        "highway": "unclassified",
+        "lane_markings": "no",
+        "lit": "yes",
+        "oneway": "yes",
+        "oneway:conditional": "yes @ (03:00-07:00)",
+        "sidewalk:left": "yes",
+        "sidewalk:right": "separate",
+        "surface": "paving_stones",
+        "toll": "no",
+        "width": "4"
+      }
+    },
+    {
+      "way": 1137967156,
+      "from": [
+        140.7190788,
+        41.7672537
+      ],
+      "to": [
+        140.7191389,
+        41.7672881
+      ],
+      "length_m": 6.281983400232209,
+      "busProtected": false,
+      "decision": "removed_from_car_graph",
+      "tags": {
+        "access": "customers",
+        "highway": "service",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "way": 1137967156,
+      "from": [
+        140.7191389,
+        41.7672881
+      ],
+      "to": [
+        140.7190788,
+        41.7672537
+      ],
+      "length_m": 6.281983400232209,
+      "busProtected": false,
+      "decision": "removed_from_car_graph",
+      "tags": {
+        "access": "customers",
+        "highway": "service",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "way": 1137967156,
+      "from": [
+        140.7191389,
+        41.7672881
+      ],
+      "to": [
+        140.7191515,
+        41.7672953
+      ],
+      "length_m": 1.3162136160817803,
+      "busProtected": false,
+      "decision": "removed_from_car_graph",
+      "tags": {
+        "access": "customers",
+        "highway": "service",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "way": 1137967156,
+      "from": [
+        140.7191515,
+        41.7672953
+      ],
+      "to": [
+        140.7191389,
+        41.7672881
+      ],
+      "length_m": 1.3162136160817803,
+      "busProtected": false,
+      "decision": "removed_from_car_graph",
+      "tags": {
+        "access": "customers",
+        "highway": "service",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "way": 1137967149,
+      "from": [
+        140.7191598,
+        41.7673
+      ],
+      "to": [
+        140.7194115,
+        41.7674434
+      ],
+      "length_m": 26.264075883036224,
+      "busProtected": false,
+      "decision": "removed_from_car_graph",
+      "tags": {
+        "access": "customers",
+        "highway": "service",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "way": 1137967149,
+      "from": [
+        140.7194115,
+        41.7674434
+      ],
+      "to": [
+        140.7191598,
+        41.7673
+      ],
+      "length_m": 26.264075883036224,
+      "busProtected": false,
+      "decision": "removed_from_car_graph",
+      "tags": {
+        "access": "customers",
+        "highway": "service",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "way": 1137967150,
+      "from": [
+        140.7194115,
+        41.7674434
+      ],
+      "to": [
+        140.7194504,
+        41.7674886
+      ],
+      "length_m": 5.966305349945748,
+      "busProtected": false,
+      "decision": "removed_from_car_graph",
+      "tags": {
+        "access": "customers",
+        "highway": "service",
+        "oneway": "yes",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "way": 1137967150,
+      "from": [
+        140.7194504,
+        41.7674886
+      ],
+      "to": [
+        140.7195499,
+        41.767549
+      ],
+      "length_m": 10.637283563948932,
+      "busProtected": false,
+      "decision": "removed_from_car_graph",
+      "tags": {
+        "access": "customers",
+        "highway": "service",
+        "oneway": "yes",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "way": 1137967151,
+      "from": [
+        140.7194804,
+        41.7674593
+      ],
+      "to": [
+        140.7194115,
+        41.7674434
+      ],
+      "length_m": 5.984847675802843,
+      "busProtected": false,
+      "decision": "removed_from_car_graph",
+      "tags": {
+        "access": "customers",
+        "highway": "service",
+        "oneway": "yes",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "way": 1137967151,
+      "from": [
+        140.7195808,
+        41.7675185
+      ],
+      "to": [
+        140.7194804,
+        41.7674593
+      ],
+      "length_m": 10.612393304788572,
+      "busProtected": false,
+      "decision": "removed_from_car_graph",
+      "tags": {
+        "access": "customers",
+        "highway": "service",
+        "oneway": "yes",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "way": 152679615,
+      "from": [
+        140.7281091,
+        41.7726384
+      ],
+      "to": [
+        140.728106,
+        41.7726391
+      ],
+      "length_m": 0.26877607902378475,
+      "busProtected": true,
+      "decision": "retained_short_bus_link",
+      "tags": {
+        "alt_name": "恵山国道",
+        "alt_name:en": "Esan National Highway",
+        "foot": "no",
+        "highway": "trunk",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "40",
+        "name": "国道278号",
+        "name:en": "National Highway Route 278",
+        "name:ja": "国道278号",
+        "oneway": "yes",
+        "ref": "278",
+        "sidewalk": "no",
+        "sidewalk:both": "separate",
+        "source": "GSImaps/std",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "way": 24259812,
+      "from": [
+        140.7328119,
+        41.7711577
+      ],
+      "to": [
+        140.7328168,
+        41.7711496
+      ],
+      "length_m": 0.9868058066332,
+      "busProtected": true,
+      "decision": "retained_short_bus_link",
+      "tags": {
+        "alt_name": "恵山国道",
+        "alt_name:en": "Esan National Highway",
+        "highway": "trunk",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "40",
+        "name": "国道278号",
+        "name:en": "National Highway Route 278",
+        "name:ja": "国道278号",
+        "oneway": "yes",
+        "ref": "278",
+        "sidewalk:both": "separate",
+        "source": "GSImaps/std",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "way": 244044278,
+      "from": [
+        140.7508263,
+        41.78592
+      ],
+      "to": [
+        140.7508241,
+        41.7859114
+      ],
+      "length_m": 0.9719073613569622,
+      "busProtected": true,
+      "decision": "retained_short_bus_link",
+      "tags": {
+        "highway": "primary",
+        "lanes": "1",
+        "name:en": "Hakodate-Minami-Yabe Line",
+        "name:ja": "函館南茅部線",
+        "name:ko": "하코다테 미나미 카야베선",
+        "oneway": "yes",
+        "ref": "83",
+        "surface": "asphalt"
+      }
+    }
+  ],
+  "busTagConflicts": [
+    {
+      "way": 776692928,
+      "from": [
+        140.7169339,
+        41.7670653
+      ],
+      "to": [
+        140.7168283,
+        41.7670162
+      ],
+      "tags": {
+        "bus": "no",
+        "cycleway:left": "no",
+        "hgv": "no",
+        "highway": "unclassified",
+        "lane_markings": "no",
+        "lit": "yes",
+        "oneway": "yes",
+        "oneway:conditional": "yes @ (03:00-07:00)",
+        "sidewalk:both": "yes",
+        "surface": "paving_stones",
+        "toll": "no",
+        "width": "7"
+      }
+    },
+    {
+      "way": 776692927,
+      "from": [
+        140.717089,
+        41.7671476
+      ],
+      "to": [
+        140.7169339,
+        41.7670653
+      ],
+      "tags": {
+        "bridge": "yes",
+        "bus": "no",
+        "cycleway:left": "no",
+        "foot": "yes",
+        "hgv": "no",
+        "highway": "unclassified",
+        "lane_markings": "no",
+        "layer": "1",
+        "lit": "yes",
+        "oneway": "yes",
+        "oneway:conditional": "yes @ (03:00-07:00)",
+        "sidewalk": "no",
+        "surface": "paving_stones",
+        "toll": "no",
+        "width": "4"
+      }
+    },
+    {
+      "way": 776692927,
+      "from": [
+        140.7174697,
+        41.7673494
+      ],
+      "to": [
+        140.717089,
+        41.7671476
+      ],
+      "tags": {
+        "bridge": "yes",
+        "bus": "no",
+        "cycleway:left": "no",
+        "foot": "yes",
+        "hgv": "no",
+        "highway": "unclassified",
+        "lane_markings": "no",
+        "layer": "1",
+        "lit": "yes",
+        "oneway": "yes",
+        "oneway:conditional": "yes @ (03:00-07:00)",
+        "sidewalk": "no",
+        "surface": "paving_stones",
+        "toll": "no",
+        "width": "4"
+      }
+    },
+    {
+      "way": 244671388,
+      "from": [
+        140.7174938,
+        41.7673734
+      ],
+      "to": [
+        140.7174697,
+        41.7673494
+      ],
+      "tags": {
+        "bus": "no",
+        "cycleway:left": "no",
+        "hgv": "no",
+        "highway": "unclassified",
+        "lane_markings": "no",
+        "lit": "yes",
+        "oneway": "yes",
+        "oneway:conditional": "yes @ (03:00-07:00)",
+        "sidewalk:left": "yes",
+        "sidewalk:right": "separate",
+        "surface": "paving_stones",
+        "toll": "no",
+        "width": "4"
+      }
+    }
+  ],
+  "incompleteRestriction": {
+    "type": "relation",
+    "id": 6084040,
+    "members": [
+      {
+        "type": "node",
+        "ref": 2522205268,
+        "role": "via"
+      }
+    ],
+    "tags": {
+      "restriction": "no_u_turn",
+      "type": "restriction"
+    }
+  },
+  "limitations": [
+    "Legacy geometry not present in supplied snapshot retained unless exact endpoint replacement verified.",
+    "OSM grade tags and coordinate crossings checked for matched edges; legacy grade identity unverified.",
+    "Lane count capped at 3; even split assumption for two-way roads; no odd total split; no conditional tag inference.",
+    "Bus=no conflicts retained for timetable continuity pending route source confirmation; not a claim of legal bus travel.",
+    "No inference from incomplete U-turn relation."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0-rc3b",
+  "base": "1.0.0-rc3-maplayout",
+  "changes": [
+    "Frequency insertion score weights effective gap by existing relative hourly demand profile; preserves original trips and exclusions",
+    "Matched baseline itinerary scheduled wait; actual boarded wait retained; waiting-at-end and accumulated observed wait saved",
+    "Scheduled wait shown in primary comparison; actual boarded wait in expandable details; same six primary rows; original map layout CSS unchanged",
+    "Admin trial CSV adds wait diagnostics; version/storage isolation",
+    "Traffic census location matching candidate CSV, CO2 formula checks"
+  ],
+  "validation": {
+    "distinctPolicyCombinationsTested": 8,
+    "totalPolicyCombinations": 27,
+    "baselineTested": true,
+    "completedRunsIncludingRepeatedBaseline": 14,
+    "allCompletedRunsPassed": true,
+    "clientMockChecks": 53,
+    "adminMockChecks": 28,
+    "embeddedScriptSyntaxChecks": 38,
+    "frequencyInvariantChecks": 5,
+    "co2FormulaChecks": 12,
+    "co2ClampChecks": 4,
+    "networkStructure": "pass",
+    "implementedTurnRestrictions": "6/6",
+    "browserLayout": "incomplete; 18 preliminary checks passed, execution timed out before baseline completion; no new layout result claimed",
+    "directWindows": "not tested",
+    "census": "76 sections, 57 traffic units, 228 hourly rows, 152 directional candidate rows; no confirmed link mapping"
+  },
+  "limitations": [
+    "Five-minute actual boarded wait unchanged for increase",
+    "Demand profile is road traffic proxy, not observed bus demand",
+    "No new physical bus lane model",
+    "Remaining 19 policy combinations not rerun in this release",
+    "No exact field location or CO2 calibration",
+    "Windows real time pilot not done",
+    "Old records incompatible; no JSON encryption",
+    "Prior reports and screenshots in archive are historical unless named RC3B"
+  ]
+}

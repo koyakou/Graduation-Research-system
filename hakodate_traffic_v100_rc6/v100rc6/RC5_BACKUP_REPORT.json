@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "checks": [
+    "salt_random",
+    "iv_random",
+    "cipher_random",
+    "plaintext_not_in_envelope",
+    "name_preserved",
+    "byte_exact",
+    "hash_match",
+    "wrong_password",
+    "tampered_ciphertext",
+    "tampered_iv",
+    "tampered_salt",
+    "wrong_kdf",
+    "invalid_format",
+    "short_password",
+    "wrong_number",
+    "wrong_state",
+    "wrong_mode",
+    "path_traversal",
+    "invalid_json",
+    "pilot_2_in-progress.json",
+    "2_withdrawn.json",
+    "2_conflict.json"
+  ],
+  "scope": "Node WebCrypto, actual bundled encryption script; synthetic records; no Windows file:// test"
+}

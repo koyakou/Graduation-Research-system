@@ -1,0 +1,2 @@
+© OpenStreetMap contributors. Open Database License (ODbL). https://www.openstreetmap.org/copyright
+Source: user-supplied Overpass API JSON, 2026-12-10T01:52:00Z.

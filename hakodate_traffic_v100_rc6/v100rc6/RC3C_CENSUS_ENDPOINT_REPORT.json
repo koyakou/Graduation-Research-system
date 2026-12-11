@@ -1,0 +1,11 @@
+{
+  "sections": 76,
+  "routeNameMatches": 76,
+  "endpointCandidates": 91,
+  "uniqueEndpointCandidates": 35,
+  "bothEndpointsCandidates": 29,
+  "bothUniqueCandidates": 9,
+  "candidateRows": 182,
+  "confirmedCounterLocations": 0,
+  "method": "exact normalized route names and shared OSM node IDs; same-name junctions excluded; no geographic or direction confirmation"
+}
